@@ -1,0 +1,19 @@
+# Raw data is not redistributed; scripts/00_get_data.py downloads it
+data/raw/*
+!data/raw/.gitkeep
+
+# Local database built by the pipeline
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

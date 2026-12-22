@@ -36,6 +36,8 @@ COUPON_USE = """
     FROM mart_campaigns WHERE is_complete ORDER BY CAST(campaign_id AS INTEGER)
 """
 
+SPENDING_GROUPS = {1: "Lowest fifth", 2: "Second", 3: "Middle", 4: "Fourth", 5: "Highest fifth"}
+
 PLACEMENTS = {"display_only": "Display only", "mailer_only": "Mailer only", "display_and_mailer": "Display and mailer",
               "any_promo": "Any promo", "after_promo": "After the promo"}
 
@@ -43,6 +45,26 @@ PLACEMENTS = {"display_only": "Display only", "mailer_only": "Mailer only", "dis
 def save(df: pd.DataFrame, name: str) -> None:
     df.to_csv(PROCESSED / f"{name}.csv", index=False, lineterminator="\n")
     print(f"export  {name}: {len(df)} rows")
+
+
+def named_query(name: str) -> str:
+    """Return one query of sql/04_analysis.sql, so the dashboard uses the same logic as the report."""
+    sql = (ROOT / "sql" / "04_analysis.sql").read_text(encoding="utf-8")
+    return re.search(rf"-- name: {name}\n(.*?);", sql, re.S).group(1)
+
+
+def spending_groups(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
+    """Coupon use by spending before the campaign: q2_redemption_by_baseline, kept by campaign."""
+    query = named_query("q2_redemption_by_baseline")
+    ranked = query[: query.index("SELECT spend_group,")]
+    groups = con.execute(f"""{ranked}
+        SELECT 'Spending group' AS "View", campaign_id AS "Campaign", 'Type A' AS "Campaign type",
+               spend_group, COUNT(*) AS "Recipients", COUNT(d.household_id) AS "Households using a coupon"
+        FROM ranked r
+        LEFT JOIN (SELECT DISTINCT campaign_id, household_id FROM stg_redemptions) d USING (campaign_id, household_id)
+        GROUP BY ALL ORDER BY ALL""").df()
+    groups["Spending group"] = groups.pop("spend_group").map(SPENDING_GROUPS)
+    return groups
 
 
 def campaign_page(con: duckdb.DuckDBPyConnection, matched: pd.DataFrame) -> pd.DataFrame:
@@ -61,7 +83,7 @@ def campaign_page(con: duckdb.DuckDBPyConnection, matched: pd.DataFrame) -> pd.D
         count = matched[matched["recipient"] == 1].groupby("campaign_id").size()
         gaps.append(pd.DataFrame({"View": "Difference", "Campaign": total.index, "Campaign type": "Type A",
                                   "Period": label, "Households": count.to_numpy(), "Total": total.to_numpy()}))
-    out = pd.concat([con.execute(COUPON_USE).df(), weeks, *gaps], ignore_index=True)
+    out = pd.concat([con.execute(COUPON_USE).df(), weeks, *gaps, spending_groups(con)], ignore_index=True)
     out["Campaign"] = "Campaign " + out["Campaign"].astype(str)
     integers = ["Recipients", "Households using a coupon", "Coupons used", "Week from start", "Households"]
     return out.round(4).astype({c: "Int64" for c in integers})
@@ -77,8 +99,7 @@ def promo_page(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
     states.insert(4, "Placement", states.pop("state").map(PLACEMENTS))
 
     # Same query as q3_weeks_around_promo, kept by category and brand instead of one total.
-    sql = (ROOT / "sql" / "04_analysis.sql").read_text(encoding="utf-8")
-    query = re.search(r"-- name: q3_weeks_around_promo\n(.*?);", sql, re.S).group(1)
+    query = named_query("q3_weeks_around_promo")
     query = query[: query.index("SELECT distance AS weeks_from_promo")]
     weeks = con.execute(f"""{query}
         SELECT 'Weeks around promo' AS "View", {names}, g.distance AS "Weeks from promo", SUM(g.units) AS "Units sold",

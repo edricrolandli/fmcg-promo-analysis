@@ -49,7 +49,7 @@ The highest bar is always blue, so the highlight moves with the filters.
 ## Visual design
 Chart titles say what is shown, not what was found, so they stay correct under any filter. The findings are in the [main README](../README.md) and the [one-page summary](../reports/one_page_summary.pdf).
 
-Each page has the same layout: the question and the filters on top, then the key numbers, then the charts. Every chart sits in its own white card with a thin border on a light grey background.
+Each page has the same layout: the question, the page buttons and the filters on top, then the key numbers, then the charts. Every chart sits in its own white card with a thin border on a light grey background.
 
 | Color | Meaning | Example |
 |---|---|---|

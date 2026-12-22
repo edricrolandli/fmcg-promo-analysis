@@ -97,3 +97,110 @@ SELECT state, SUM(quantity) AS units,
 FROM states
 GROUP BY state
 ORDER BY state;
+
+-- Same households, two types: coupon use of households that received at least one Type A and one
+-- Type B campaign, so the type difference is not only a difference between households.
+-- name: q2_same_households
+WITH received AS (
+    SELECT ch.household_id, c.campaign_type, d.household_id IS NOT NULL AS redeemed
+    FROM stg_campaign_households ch
+    JOIN mart_campaigns c USING (campaign_id)
+    LEFT JOIN (SELECT DISTINCT campaign_id, household_id FROM stg_redemptions) d USING (campaign_id, household_id)
+    WHERE c.is_complete AND c.campaign_type IN ('Type A', 'Type B')
+),
+both_types AS (
+    SELECT household_id FROM received GROUP BY household_id HAVING COUNT(DISTINCT campaign_type) = 2
+)
+SELECT campaign_type,
+       COUNT(DISTINCT household_id)          AS households,
+       COUNT(*)                              AS campaigns_received,
+       ROUND(AVG(redeemed::INT), 4)          AS redemption_rate
+FROM received SEMI JOIN both_types USING (household_id)
+GROUP BY campaign_type
+ORDER BY campaign_type;
+
+-- Units by distance to the nearest promo week, against weeks at least 5 weeks away from any promo.
+-- Weeks with a promo on both sides are left out.
+-- name: q3_weeks_around_promo
+WITH product_weeks AS (
+    SELECT product_id, MIN(week) AS first_week, MAX(week) AS last_week
+    FROM (SELECT product_id, week FROM clean_transactions WHERE week > 1
+          UNION ALL SELECT product_id, week FROM clean_promo_weeks)
+    GROUP BY product_id
+),
+sales AS (
+    SELECT store_id, product_id, week, SUM(quantity) AS units
+    FROM clean_transactions JOIN clean_promo_stores USING (store_id)
+    WHERE week > 1 GROUP BY ALL
+),
+promo AS (
+    SELECT store_id, product_id, week FROM clean_promo_weeks
+    SEMI JOIN (SELECT DISTINCT store_id, product_id FROM sales) USING (store_id, product_id)
+),
+near AS (
+    SELECT p.store_id, p.product_id, p.week + n.i AS week,
+           ARG_MIN(n.i, ABS(n.i)) AS distance,
+           BOOL_OR(n.i < 0) AND BOOL_OR(n.i > 0) AND NOT BOOL_OR(n.i = 0) AS both_sides
+    FROM promo p
+    CROSS JOIN (SELECT UNNEST(RANGE(-4, 5)) AS i) n
+    JOIN product_weeks pw USING (product_id)
+    WHERE p.week + n.i BETWEEN pw.first_week AND pw.last_week
+    GROUP BY ALL
+),
+near_units AS (
+    SELECT n.*, COALESCE(s.units, 0) AS units
+    FROM near n LEFT JOIN sales s USING (store_id, product_id, week)
+),
+far AS (
+    SELECT n.store_id, n.product_id,
+           ANY_VALUE(pw.last_week - pw.first_week + 1) - n.near_weeks AS far_weeks,
+           SUM(s.units) - n.near_total                                AS far_units
+    FROM (SELECT store_id, product_id, COUNT(*) AS near_weeks, SUM(units) AS near_total
+          FROM near_units GROUP BY ALL) n
+    JOIN sales s USING (store_id, product_id)
+    JOIN product_weeks pw USING (product_id)
+    GROUP BY n.store_id, n.product_id, n.near_weeks, n.near_total
+),
+grouped AS (
+    SELECT store_id, product_id, distance, COUNT(*) AS n_weeks, SUM(units) AS units
+    FROM near_units WHERE NOT both_sides GROUP BY ALL
+)
+SELECT distance AS weeks_from_promo,
+       SUM(n_weeks) AS product_store_weeks,
+       ROUND(SUM(units * far_weeks / (n_weeks + far_weeks)) / SUM(far_units * n_weeks / (n_weeks + far_weeks)), 3) AS lift
+FROM grouped JOIN far USING (store_id, product_id)
+WHERE far_weeks > 0
+GROUP BY distance
+ORDER BY distance;
+
+-- Second method: the same product in the same week, stores with the promo against stores without it.
+-- Season and chain-wide price cuts are the same on both sides. Stores are weighted by their usual units.
+-- name: q3_same_week_check
+WITH sales AS (
+    SELECT store_id, product_id, week, SUM(quantity) AS units
+    FROM clean_transactions JOIN clean_promo_stores USING (store_id)
+    WHERE week > 1 GROUP BY ALL
+),
+store_size AS (SELECT store_id, SUM(units) / 52 AS size FROM sales GROUP BY store_id),
+pairs AS (SELECT DISTINCT store_id, product_id FROM sales),
+product_size AS (SELECT product_id, SUM(size) AS size FROM pairs JOIN store_size USING (store_id) GROUP BY product_id),
+promoted AS (
+    SELECT w.product_id, w.week, SUM(z.size) AS size, SUM(COALESCE(s.units, 0)) AS units
+    FROM clean_promo_weeks w
+    JOIN pairs USING (store_id, product_id)
+    JOIN store_size z USING (store_id)
+    LEFT JOIN sales s USING (store_id, product_id, week)
+    GROUP BY ALL
+),
+compared AS (
+    SELECT p.product_id, p.week, p.size, p.units,
+           ps.size - p.size                 AS other_size,
+           COALESCE(t.units, 0) - p.units   AS other_units
+    FROM promoted p
+    JOIN product_size ps USING (product_id)
+    LEFT JOIN (SELECT product_id, week, SUM(units) AS units FROM sales GROUP BY ALL) t USING (product_id, week)
+)
+SELECT COUNT(DISTINCT product_id) AS products, SUM(units) AS promo_units,
+       ROUND(SUM(units * other_size / (size + other_size)) / SUM(other_units * size / (size + other_size)), 3) AS lift
+FROM compared
+WHERE other_size > 0.01;

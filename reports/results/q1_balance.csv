@@ -1,0 +1,5 @@
+feature,recipients_before,comparison_before,difference_before,recipients_after,comparison_after,difference_after
+baseline_weekly_sales,36.217,12.945,0.739,36.2175,35.7079,0.0162
+baseline_trend,-0.1366,1.0387,-0.0491,-0.1253,-0.2738,0.0062
+baseline_weekly_trips,1.3608,0.4755,0.6951,1.3433,1.2677,0.0593
+active_weeks,7.9071,3.6829,1.4453,7.9016,7.8518,0.0171

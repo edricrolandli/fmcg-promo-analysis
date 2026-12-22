@@ -1,0 +1,15 @@
+method,comparison,estimate,ci_low,ci_high,p_value
+1 closest household,gap before the campaign,2.8356,-0.09,5.7611,0.0575
+1 closest household,campaign vs baseline,3.1611,0.2737,6.0486,0.0319
+1 closest household,campaign vs last 4 weeks,0.3256,-2.8326,3.4838,0.8399
+3 closest households,gap before the campaign,1.5678,-1.1468,4.2824,0.2576
+3 closest households,campaign vs baseline,2.6495,0.1533,5.1456,0.0375
+3 closest households,campaign vs last 4 weeks,1.0816,-1.7147,3.878,0.4484
+5 closest households,gap before the campaign,2.0114,-0.7672,4.79,0.156
+5 closest households,campaign vs baseline,2.4806,0.0227,4.9385,0.0479
+5 closest households,campaign vs last 4 weeks,0.4692,-2.3421,3.2805,0.7436
+"1 closest, matched on all 16 weeks",campaign vs 16 weeks,1.8667,-0.9636,4.6971,0.1961
+"3 closest, matched on all 16 weeks",campaign vs 16 weeks,2.1027,-0.227,4.4323,0.0769
+"5 closest, matched on all 16 weeks",campaign vs 16 weeks,1.7195,-0.5645,4.0035,0.1401
+"regression, all households",gap before the campaign,2.8866,0.7949,4.9783,0.0068
+"regression, all households","campaign, adjusted for 16 weeks",1.9888,0.2446,3.733,0.0254

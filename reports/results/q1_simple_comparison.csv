@@ -1,0 +1,7 @@
+campaign_id,is_recipient,households,baseline,precheck,campaign_period
+8,True,1076,52.28,51.14,50.41
+8,False,1393,16.53,17.63,18.31
+13,True,1077,53.66,51.38,50.46
+13,False,1392,16.46,16.56,16.31
+18,True,1133,50.11,49.83,53.67
+18,False,1336,15.5,17.01,18.96

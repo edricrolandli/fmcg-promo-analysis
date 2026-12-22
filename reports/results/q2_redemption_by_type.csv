@@ -1,0 +1,4 @@
+campaign_type,campaigns,recipients,redeemers,redemption_rate,lowest_campaign,highest_campaign,coupons_per_redeemer,median_products,median_days
+Type A,4,3647.0,604.0,0.1656,0.0997,0.1889,2.84,26346,48
+Type B,12,1709.0,121.0,0.0708,0.0253,0.1154,2.03,388,33
+Type C,3,301.0,21.0,0.0698,0.0154,0.1667,1.76,506,57

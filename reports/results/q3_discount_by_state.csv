@@ -1,0 +1,5 @@
+state,units,discounted_share
+display_and_mailer,101953.0,0.9422
+display_only,112133.0,0.6265
+mailer_only,230469.0,0.9247
+not_promoted,1346276.0,0.4083

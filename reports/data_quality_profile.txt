@@ -1,0 +1,149 @@
+## Transactions: size and period
+   rows  households  baskets  stores  products          first_sale           last_sale  sales_value
+1469307        2469   155848     457     68509 2017-01-01 11:53:26 2018-01-01 04:01:20   4596039.58
+
+## Transactions: suspicious values
+ negative_sales  zero_sales  zero_quantity  quantity_over_100  negative_discounts  with_retail_disc  with_coupon_disc  missing_keys
+              0       11226           8869              13510                   0            736369             21889             0
+
+## Transactions: exact duplicate rows
+ duplicate_rows
+              0
+
+## Transactions: products missing from the product table
+ rows  sales_value
+ 4836       172.57
+
+## Transactions by month
+  month  households  baskets  sales_value
+2017-01        1982    12721     370887.0
+2017-02        1946    11787     350071.0
+2017-03        2025    12981     380301.0
+2017-04        2008    12728     373646.0
+2017-05        2075    13663     400771.0
+2017-06        2027    13015     373513.0
+2017-07        2078    13754     397367.0
+2017-08        2033    13419     384747.0
+2017-09        2028    12636     368006.0
+2017-10        2052    13252     387403.0
+2017-11        2061    12716     385552.0
+2017-12        2057    13090     421882.0
+2018-01          77       86       1893.0
+
+## Transactions: first and last weeks
+ week  first_day   last_day  days  sales_value
+    1 2017-01-01 2017-01-02     2      10477.0
+    2 2017-01-02 2017-01-09     8      93370.0
+   52 2017-12-18 2017-12-24     7     113193.0
+   53 2017-12-26 2018-01-01     7      80829.0
+
+## Departments by sales
+      department   rows  sales_value  share  max_quantity
+         GROCERY 928997    2316394.0 0.5040          54.0
+         DRUG GM 156171     596827.0 0.1299          90.0
+            FUEL  12997     329594.0 0.0717       89638.0
+         PRODUCE 147651     322859.0 0.0702         144.0
+            MEAT  49822     308575.0 0.0671          40.0
+      MEAT-PCKGD  63041     232283.0 0.0505          14.0
+            DELI  35478     148344.0 0.0323          14.0
+   MISCELLANEOUS   4871      78859.0 0.0172       36140.0
+          PASTRY  21719      69117.0 0.0150          32.0
+       NUTRITION  18595      57261.0 0.0125          30.0
+   SEAFOOD-PCKGD   6428      35977.0 0.0078          15.0
+          FLORAL   2590      22303.0 0.0049          13.0
+       COSMETICS   4470      18987.0 0.0041           4.0
+       SALAD BAR   5559      17812.0 0.0039           7.0
+         SEAFOOD   2339      17081.0 0.0037           7.0
+         SPIRITS   1194      12300.0 0.0027           4.0
+   GARDEN CENTER    484       5352.0 0.0012          16.0
+     CHEF SHOPPE    600       1702.0 0.0004           4.0
+TRAVEL & LEISURE    475       1426.0 0.0003           3.0
+      RESTAURANT    316       1261.0 0.0003           6.0
+          COUPON    411        653.0 0.0001           6.0
+  FROZEN GROCERY    144        420.0 0.0001           4.0
+      AUTOMOTIVE     37        302.0 0.0001           3.0
+             NaN   4836        173.0 0.0000           3.0
+    GM MERCH EXP     39         67.0 0.0000           2.0
+   PHOTO & VIDEO     17         52.0 0.0000           2.0
+ CNTRL/STORE SUP     15         45.0 0.0000           3.0
+   POSTAL CENTER      5          7.0 0.0000           2.0
+            TOYS      2          4.0 0.0000           2.0
+  PROD-WHS SALES      3          3.0 0.0000           1.0
+ ELECT &PLUMBING      1          1.0 0.0000           1.0
+
+## Products: duplicates and missing fields
+ rows  products  no_department  no_category  no_brand
+92331     92331              0          540         0
+
+## Campaigns: type, dates, reach and redemption
+campaign_id campaign_type start_date   end_date  days  households  redeemers  redemptions
+         24        Type C 2016-11-14 2017-01-16    64          12          0            0
+         25        Type B 2016-12-06 2017-02-05    62          17          1            1
+         26        Type B 2016-12-28 2017-02-19    54         118         12           22
+         27        Type A 2017-02-08 2017-03-26    47         361         36           64
+          1        Type B 2017-03-03 2017-04-09    38          13          1            1
+          2        Type B 2017-03-08 2017-04-09    33          48          2            5
+          3        Type C 2017-03-13 2017-05-08    57          12          2            2
+          4        Type B 2017-03-29 2017-04-30    33          81          6           11
+          5        Type B 2017-04-03 2017-05-07    35         166          8           13
+          6        Type C 2017-04-19 2017-05-21    33          65          1            1
+          7        Type B 2017-04-24 2017-05-28    35         198          5            7
+          8        Type A 2017-05-08 2017-06-25    49        1076        158          372
+          9        Type B 2017-05-31 2017-07-02    33         176         20           43
+         10        Type B 2017-06-28 2017-07-30    33         123         10           15
+         11        Type B 2017-07-12 2017-08-27    47         214          6            8
+         12        Type B 2017-07-12 2017-08-13    33         170         11           26
+         13        Type A 2017-08-08 2017-09-24    48        1077        196          629
+         14        Type C 2017-09-04 2017-11-08    66         224         18           34
+         15        Type C 2017-09-20 2018-02-28   162          17          2            2
+         16        Type B 2017-10-04 2017-11-05    33         188         19           43
+         17        Type B 2017-10-18 2017-11-19    33         202         18           45
+         18        Type A 2017-10-30 2017-12-24    56        1133        214          653
+         19        Type B 2017-11-15 2017-12-17    33         130         15           29
+         20        Type C 2017-11-27 2018-02-05    71         244         11           22
+         21        Type B 2017-12-06 2018-01-07    33          65          2            3
+         22        Type B 2017-12-06 2018-01-07    33         276         15           43
+         23        Type B 2017-12-28 2018-02-04    39         183          3            8
+
+## Households by number of campaigns received
+campaigns  households  avg_yearly_sales  median_yearly_sales
+        0         910            592.66               363.93
+      1-2         511           1270.86              1100.93
+      3-5         582           2339.64              2040.48
+       6+         466           4389.78              3854.28
+
+## Campaign households without transactions
+ households
+          0
+
+## Promotions: codes
+display_location mailer_location    rows
+               0               A 8008845
+               0               D 2066985
+               9               0 1351328
+               5               0  960839
+               7               0  959650
+               6               0  888286
+               3               0  745760
+               0               H  724859
+               2               0  657213
+               0               F  568446
+               1               0  478026
+               5               A  351383
+               A               0  323663
+               3               A  280967
+               2               A  272607
+               4               0  267237
+               7               A  226036
+               0               J  172021
+               0               L  150768
+               0               C  143857
+               7               D  139953
+               9               A  114795
+               6               A  104568
+               1               A  100241
+               0               X   93352
+
+## Promotions: key, coverage and overlap with sales
+    rows     keys  stores  products  first_week  last_week
+20940529 20927744     112     59800           1         53

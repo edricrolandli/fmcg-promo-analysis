@@ -23,11 +23,11 @@ Both files are written by [`scripts/04_dashboard_data.py`](../scripts/04_dashboa
 Full definitions: [`docs/metric_definitions.md`](../docs/metric_definitions.md).
 
 ## Pages
-**1. Campaigns: do coupon campaigns raise spending?**
+**1. Campaigns: "Do coupon campaigns raise spending?"**
 Weekly sales of recipients and similar households, the difference between them before and during the campaign, and coupon use by campaign type and by campaign.
 Check values: 19 campaigns · 5,657 recipients · coupon use 13.2% (Type A 16.6%, B 7.1%, C 7.0%) · 2.68 coupons per household · difference $2.84 in the last 4 weeks before and $3.16 during the campaign.
 
-**2. Promotions: what sells more on display or in the mailer?**
+**2. Promotions: "What sells more on promo?"**
 Units before, during and after a promo, units by placement, and the top 15 categories.
 Check values: 427,544 units on promo · 2.6x on promo · 1.2x after promo · display and mailer 4.3x, display only 2.4x, mailer only 2.3x · bacon 10.4x.
 
@@ -48,6 +48,8 @@ The highest bar is always blue, so the highlight moves with the filters.
 
 ## Visual design
 Chart titles say what is shown, not what was found, so they stay correct under any filter. The findings are in the [main README](../README.md) and the [one-page summary](../reports/one_page_summary.pdf).
+
+Each page has the same layout: the question and the filters on top, then the key numbers, then the charts. Every chart sits in its own white card with a thin border on a light grey background.
 
 | Color | Meaning | Example |
 |---|---|---|

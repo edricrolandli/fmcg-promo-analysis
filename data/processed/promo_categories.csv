@@ -1,0 +1,874 @@
+category_name,aisle,brand,state,units,state_term,normal_term
+Apples,Fresh produce,National,after_promo,1442.0,1052.201736,881.794704
+Apples,Fresh produce,National,any_promo,1716.0,1302.749309,656.606094
+Apples,Fresh produce,National,display_and_mailer,14.0,8.271053,1.967085
+Apples,Fresh produce,National,display_only,100.0,62.956266,16.374496
+Apples,Fresh produce,National,mailer_only,1602.0,1248.806799,642.170641
+Apples,Fresh produce,Private,after_promo,21.0,16.247619,18.215251
+Apples,Fresh produce,Private,any_promo,35.0,27.891892,12.641441
+Apples,Fresh produce,Private,display_only,5.0,2.891892,0.941441
+Apples,Fresh produce,Private,mailer_only,30.0,25.4,12.072727
+Bacon,Meat & seafood,National,after_promo,598.0,328.816225,255.683255
+Bacon,Meat & seafood,National,any_promo,3360.0,2247.091863,196.865677
+Bacon,Meat & seafood,National,display_and_mailer,2100.0,1609.266576,100.972457
+Bacon,Meat & seafood,National,display_only,173.0,80.00171,38.952648
+Bacon,Meat & seafood,National,mailer_only,1087.0,856.853673,86.887068
+Bacon,Meat & seafood,Private,after_promo,149.0,77.127943,104.188423
+Bacon,Meat & seafood,Private,any_promo,1152.0,669.171461,84.313615
+Bacon,Meat & seafood,Private,display_and_mailer,568.0,413.130344,36.077178
+Bacon,Meat & seafood,Private,display_only,107.0,36.9463,16.405417
+Bacon,Meat & seafood,Private,mailer_only,477.0,355.510766,49.926017
+Bagged snacks,Snacks & sweets,National,after_promo,3727.0,1914.590037,1505.362627
+Bagged snacks,Snacks & sweets,National,any_promo,11144.0,3624.255727,1558.194984
+Bagged snacks,Snacks & sweets,National,display_and_mailer,3191.0,1247.376661,329.31892
+Bagged snacks,Snacks & sweets,National,display_only,5196.0,2140.274299,900.330523
+Bagged snacks,Snacks & sweets,National,mailer_only,2757.0,1487.530781,734.512329
+Bagged snacks,Snacks & sweets,Private,after_promo,714.0,356.630887,306.77517
+Bagged snacks,Snacks & sweets,Private,any_promo,1548.0,495.804916,327.309033
+Bagged snacks,Snacks & sweets,Private,display_and_mailer,332.0,174.645911,89.964771
+Bagged snacks,Snacks & sweets,Private,display_only,748.0,249.887498,170.660506
+Bagged snacks,Snacks & sweets,Private,mailer_only,468.0,265.747587,209.768819
+Baking mixes,Pantry,National,after_promo,786.0,606.911474,408.936555
+Baking mixes,Pantry,National,any_promo,1691.0,1126.895301,367.977658
+Baking mixes,Pantry,National,display_and_mailer,198.0,178.861059,44.756278
+Baking mixes,Pantry,National,display_only,963.0,598.752283,155.142337
+Baking mixes,Pantry,National,mailer_only,530.0,457.972729,200.165919
+Baking mixes,Pantry,Private,after_promo,37.0,34.38554,20.95059
+Baking mixes,Pantry,Private,any_promo,68.0,60.211082,22.883333
+Baking mixes,Pantry,Private,display_and_mailer,14.0,13.699398,1.184806
+Baking mixes,Pantry,Private,display_only,47.0,40.710437,18.663743
+Baking mixes,Pantry,Private,mailer_only,7.0,6.857499,3.122337
+Baking needs,Pantry,National,after_promo,215.0,193.971986,84.158155
+Baking needs,Pantry,National,any_promo,585.0,487.125071,117.340819
+Baking needs,Pantry,National,display_and_mailer,64.0,57.954234,7.322972
+Baking needs,Pantry,National,display_only,422.0,360.501369,94.015095
+Baking needs,Pantry,National,mailer_only,99.0,89.63921,19.298474
+Baking needs,Pantry,Private,after_promo,174.0,156.834375,77.03137
+Baking needs,Pantry,Private,any_promo,424.0,348.798503,104.352763
+Baking needs,Pantry,Private,display_and_mailer,6.0,5.804816,1.508545
+Baking needs,Pantry,Private,display_only,403.0,335.014002,95.544828
+Baking needs,Pantry,Private,mailer_only,15.0,14.621225,9.010008
+Beef,Meat & seafood,National,after_promo,5726.0,2792.275984,2725.22584
+Beef,Meat & seafood,National,any_promo,13256.0,7734.372562,1971.422434
+Beef,Meat & seafood,National,display_and_mailer,22.0,17.451083,10.923166
+Beef,Meat & seafood,National,display_only,14.0,5.595887,18.00516
+Beef,Meat & seafood,National,mailer_only,13220.0,7731.118092,1962.16781
+Beef,Meat & seafood,Private,after_promo,1154.0,530.782472,551.240311
+Beef,Meat & seafood,Private,any_promo,1047.0,651.393315,392.49567
+Beef,Meat & seafood,Private,display_and_mailer,26.0,23.898059,5.509534
+Beef,Meat & seafood,Private,display_only,4.0,3.502392,1.2516
+Beef,Meat & seafood,Private,mailer_only,1017.0,636.847682,389.422611
+Beer,Drinks,National,after_promo,622.0,373.13161,317.61193
+Beer,Drinks,National,any_promo,1601.0,569.218196,406.474413
+Beer,Drinks,National,display_and_mailer,132.0,61.903047,48.840736
+Beer,Drinks,National,display_only,1328.0,509.103736,358.634483
+Beer,Drinks,National,mailer_only,141.0,85.527452,71.637977
+Beer,Drinks,Private,after_promo,1.0,0.957447,0.212766
+Beer,Drinks,Private,any_promo,7.0,0.777778,0.432398
+Beer,Drinks,Private,display_only,7.0,0.777778,0.432398
+Berries,Fresh produce,National,after_promo,1476.0,1154.893573,787.487906
+Berries,Fresh produce,National,any_promo,2362.0,1874.338787,694.742289
+Berries,Fresh produce,National,display_and_mailer,47.0,39.159127,11.927937
+Berries,Fresh produce,National,display_only,71.0,53.567414,28.95238
+Berries,Fresh produce,National,mailer_only,2244.0,1813.000009,667.255176
+Bread and buns,Bakery,National,after_promo,1758.0,1310.546772,1249.83687
+Bread and buns,Bakery,National,any_promo,4131.0,2305.982605,1274.053958
+Bread and buns,Bakery,National,display_and_mailer,429.0,400.28005,106.592979
+Bread and buns,Bakery,National,display_only,3367.0,1690.315513,1036.000157
+Bread and buns,Bakery,National,mailer_only,335.0,314.633639,175.560872
+Bread and buns,Bakery,Private,after_promo,5092.0,1757.007666,1485.660182
+Bread and buns,Bakery,Private,any_promo,11216.0,2645.213573,1465.955285
+Bread and buns,Bakery,Private,display_and_mailer,3029.0,974.892935,422.877954
+Bread and buns,Bakery,Private,display_only,4128.0,1013.043966,668.942536
+Bread and buns,Bakery,Private,mailer_only,4059.0,1783.813646,1117.481815
+Breakfast bars and fruit snacks,Snacks & sweets,National,after_promo,1665.0,1279.319632,932.939529
+Breakfast bars and fruit snacks,Snacks & sweets,National,any_promo,2583.0,1975.395398,779.352585
+Breakfast bars and fruit snacks,Snacks & sweets,National,display_and_mailer,564.0,516.379348,122.320411
+Breakfast bars and fruit snacks,Snacks & sweets,National,display_only,624.0,483.714447,183.318357
+Breakfast bars and fruit snacks,Snacks & sweets,National,mailer_only,1395.0,1186.786397,545.551057
+Breakfast bars and fruit snacks,Snacks & sweets,Private,after_promo,617.0,475.122749,454.768358
+Breakfast bars and fruit snacks,Snacks & sweets,Private,any_promo,815.0,646.12681,316.703993
+Breakfast bars and fruit snacks,Snacks & sweets,Private,display_and_mailer,148.0,133.451155,41.91133
+Breakfast bars and fruit snacks,Snacks & sweets,Private,display_only,148.0,115.4156,70.874548
+Breakfast bars and fruit snacks,Snacks & sweets,Private,mailer_only,519.0,456.253117,230.49609
+Breakfast sausage,Meat & seafood,National,after_promo,1234.0,589.190225,511.714387
+Breakfast sausage,Meat & seafood,National,any_promo,3827.0,2123.177456,408.951689
+Breakfast sausage,Meat & seafood,National,display_and_mailer,2010.0,1341.393743,162.952289
+Breakfast sausage,Meat & seafood,National,display_only,290.0,178.244033,85.196801
+Breakfast sausage,Meat & seafood,National,mailer_only,1527.0,1038.043455,254.818412
+Breakfast sausage,Meat & seafood,Private,after_promo,255.0,150.937054,140.633656
+Breakfast sausage,Meat & seafood,Private,any_promo,537.0,361.697907,102.146413
+Breakfast sausage,Meat & seafood,Private,display_and_mailer,211.0,182.953911,27.471961
+Breakfast sausage,Meat & seafood,Private,display_only,97.0,48.095337,19.68844
+Breakfast sausage,Meat & seafood,Private,mailer_only,229.0,176.318581,68.058615
+Canister snacks and snack mix,Snacks & sweets,National,after_promo,674.0,519.561348,348.421444
+Canister snacks and snack mix,Snacks & sweets,National,any_promo,1426.0,1074.580453,301.634256
+Canister snacks and snack mix,Snacks & sweets,National,display_and_mailer,439.0,387.996241,63.738268
+Canister snacks and snack mix,Snacks & sweets,National,display_only,423.0,323.026766,112.80206
+Canister snacks and snack mix,Snacks & sweets,National,mailer_only,564.0,489.657044,158.476971
+Canister snacks and snack mix,Snacks & sweets,Private,after_promo,5.0,4.586087,2.654013
+Canister snacks and snack mix,Snacks & sweets,Private,any_promo,26.0,19.500579,3.363048
+Canister snacks and snack mix,Snacks & sweets,Private,display_only,26.0,19.500579,3.363048
+Canned beans,Pantry,National,after_promo,459.0,405.652209,199.337691
+Canned beans,Pantry,National,any_promo,1626.0,1219.671844,275.573493
+Canned beans,Pantry,National,display_and_mailer,729.0,653.087708,72.225788
+Canned beans,Pantry,National,display_only,515.0,406.189495,126.067324
+Canned beans,Pantry,National,mailer_only,382.0,348.140995,110.056994
+Canned beans,Pantry,Private,after_promo,33.0,30.466062,26.160064
+Canned beans,Pantry,Private,any_promo,164.0,137.424331,38.218078
+Canned beans,Pantry,Private,display_only,164.0,137.424331,38.218078
+Canned fruit,Pantry,National,after_promo,1111.0,964.350399,481.23625
+Canned fruit,Pantry,National,any_promo,1891.0,1552.581622,414.037909
+Canned fruit,Pantry,National,display_and_mailer,354.0,332.884937,54.323568
+Canned fruit,Pantry,National,display_only,890.0,757.239698,147.101069
+Canned fruit,Pantry,National,mailer_only,647.0,601.474952,242.620271
+Canned fruit,Pantry,Private,after_promo,1051.0,834.078819,450.964879
+Canned fruit,Pantry,Private,any_promo,1069.0,869.00857,344.603653
+Canned fruit,Pantry,Private,display_and_mailer,119.0,112.936438,32.6292
+Canned fruit,Pantry,Private,display_only,392.0,331.542296,95.180716
+Canned fruit,Pantry,Private,mailer_only,558.0,489.708498,236.522258
+Canned meat and pasta,Pantry,National,after_promo,2512.0,1586.80792,1445.898188
+Canned meat and pasta,Pantry,National,any_promo,5715.0,2926.437954,1488.833574
+Canned meat and pasta,Pantry,National,display_and_mailer,1368.0,995.133107,360.201972
+Canned meat and pasta,Pantry,National,display_only,2399.0,1289.843377,636.807563
+Canned meat and pasta,Pantry,National,mailer_only,1948.0,1475.35764,864.835112
+Canned meat and pasta,Pantry,Private,after_promo,35.0,30.154752,17.686438
+Canned meat and pasta,Pantry,Private,any_promo,164.0,83.831859,28.634212
+Canned meat and pasta,Pantry,Private,display_and_mailer,0.0,0.0,1.110289
+Canned meat and pasta,Pantry,Private,display_only,152.0,72.414153,25.018054
+Canned meat and pasta,Pantry,Private,mailer_only,12.0,11.758367,2.69925
+Canned seafood,Pantry,National,after_promo,699.0,593.387921,357.409346
+Canned seafood,Pantry,National,any_promo,1253.0,990.140108,315.23069
+Canned seafood,Pantry,National,display_and_mailer,194.0,183.960439,43.237263
+Canned seafood,Pantry,National,display_only,643.0,512.295146,157.057904
+Canned seafood,Pantry,National,mailer_only,416.0,392.995264,147.747471
+Canned seafood,Pantry,Private,after_promo,353.0,307.635556,241.07658
+Canned seafood,Pantry,Private,any_promo,1180.0,915.14337,345.324803
+Canned seafood,Pantry,Private,display_and_mailer,373.0,347.535862,99.04746
+Canned seafood,Pantry,Private,display_only,575.0,438.642092,184.469417
+Canned seafood,Pantry,Private,mailer_only,232.0,215.648985,90.330214
+Canned vegetables,Pantry,National,after_promo,976.0,806.261531,514.002158
+Canned vegetables,Pantry,National,any_promo,3810.0,2797.40915,601.077247
+Canned vegetables,Pantry,National,display_and_mailer,1191.0,1043.5459,107.751462
+Canned vegetables,Pantry,National,display_only,1298.0,1010.377927,248.4635
+Canned vegetables,Pantry,National,mailer_only,1321.0,1150.936634,298.838439
+Canned vegetables,Pantry,Private,after_promo,2191.0,1631.205286,1438.80386
+Canned vegetables,Pantry,Private,any_promo,5028.0,2954.014613,1692.110791
+Canned vegetables,Pantry,Private,display_and_mailer,1391.0,1037.118177,501.834121
+Canned vegetables,Pantry,Private,display_only,2084.0,1325.416567,667.316235
+Canned vegetables,Pantry,Private,mailer_only,1553.0,1271.620339,903.460773
+Cat food,Household & personal care,National,after_promo,642.0,592.750796,503.501699
+Cat food,Household & personal care,National,any_promo,361.0,338.726831,278.45775
+Cat food,Household & personal care,National,display_and_mailer,7.0,6.837964,3.59241
+Cat food,Household & personal care,National,display_only,25.0,19.102406,15.914989
+Cat food,Household & personal care,National,mailer_only,329.0,314.029345,260.185335
+Cat food,Household & personal care,Private,after_promo,141.0,134.344929,83.226644
+Cat food,Household & personal care,Private,any_promo,149.0,141.464973,83.544011
+Cat food,Household & personal care,Private,display_and_mailer,0.0,0.0,0.15691
+Cat food,Household & personal care,Private,display_only,1.0,0.9,0.922686
+Cat food,Household & personal care,Private,mailer_only,148.0,140.688498,82.517012
+Cereal,Pantry,National,after_promo,2044.0,1608.398128,1213.246554
+Cereal,Pantry,National,any_promo,5141.0,4112.802123,993.942582
+Cereal,Pantry,National,display_and_mailer,2517.0,2247.662178,399.414781
+Cereal,Pantry,National,display_only,1268.0,1030.602476,239.63072
+Cereal,Pantry,National,mailer_only,1356.0,1219.743392,447.751091
+Cereal,Pantry,Private,after_promo,628.0,538.790278,480.729351
+Cereal,Pantry,Private,any_promo,610.0,539.63649,343.722133
+Cereal,Pantry,Private,display_and_mailer,89.0,84.894901,26.906637
+Cereal,Pantry,Private,display_only,108.0,98.451941,40.60664
+Cereal,Pantry,Private,mailer_only,413.0,373.886062,283.434141
+Checkout candy,Snacks & sweets,National,after_promo,5362.0,3260.793924,1439.452791
+Checkout candy,Snacks & sweets,National,any_promo,14179.0,6818.312053,1648.800902
+Checkout candy,Snacks & sweets,National,display_and_mailer,3820.0,2752.63857,437.319917
+Checkout candy,Snacks & sweets,National,display_only,6210.0,3415.430889,1026.418392
+Checkout candy,Snacks & sweets,National,mailer_only,4149.0,3054.632816,794.539267
+Checkout candy,Snacks & sweets,Private,after_promo,0.0,0.0,0.226704
+Checkout candy,Snacks & sweets,Private,any_promo,0.0,0.0,0.256528
+Checkout candy,Snacks & sweets,Private,display_only,0.0,0.0,0.256528
+Chicken,Meat & seafood,National,after_promo,2696.0,817.844315,665.276635
+Chicken,Meat & seafood,National,any_promo,7777.0,2570.750457,561.568549
+Chicken,Meat & seafood,National,display_and_mailer,3.0,2.524704,0.096146
+Chicken,Meat & seafood,National,display_only,10.0,3.889891,1.050845
+Chicken,Meat & seafood,National,mailer_only,7764.0,2566.289454,560.66311
+Citrus fruit,Fresh produce,National,after_promo,1002.0,873.415007,394.317538
+Citrus fruit,Fresh produce,National,any_promo,1342.0,1211.516441,346.772367
+Citrus fruit,Fresh produce,National,display_and_mailer,4.0,3.785873,0.292786
+Citrus fruit,Fresh produce,National,display_only,17.0,13.69149,6.486558
+Citrus fruit,Fresh produce,National,mailer_only,1321.0,1196.470419,340.300354
+Citrus fruit,Fresh produce,Private,any_promo,0.0,0.0,0.25
+Citrus fruit,Fresh produce,Private,mailer_only,0.0,0.0,0.25
+Coffee,Drinks,National,after_promo,220.0,174.176183,143.455281
+Coffee,Drinks,National,any_promo,632.0,480.957177,134.228139
+Coffee,Drinks,National,display_and_mailer,187.0,165.32045,26.025254
+Coffee,Drinks,National,display_only,154.0,120.183275,55.261906
+Coffee,Drinks,National,mailer_only,291.0,253.888791,65.857579
+Coffee,Drinks,Private,after_promo,179.0,140.023791,125.480828
+Coffee,Drinks,Private,any_promo,313.0,223.965129,110.380975
+Coffee,Drinks,Private,display_and_mailer,66.0,55.56487,18.298644
+Coffee,Drinks,Private,display_only,131.0,96.75643,52.521692
+Coffee,Drinks,Private,mailer_only,116.0,103.966673,53.803669
+Cold and flu,Household & personal care,National,after_promo,193.0,158.65256,107.973338
+Cold and flu,Household & personal care,National,any_promo,355.0,240.232845,123.78717
+Cold and flu,Household & personal care,National,display_and_mailer,30.0,27.464741,8.989785
+Cold and flu,Household & personal care,National,display_only,262.0,173.617907,83.584171
+Cold and flu,Household & personal care,National,mailer_only,63.0,57.878236,39.260771
+Cold and flu,Household & personal care,Private,after_promo,89.0,73.050187,30.09271
+Cold and flu,Household & personal care,Private,any_promo,151.0,95.042572,38.3414
+Cold and flu,Household & personal care,Private,display_and_mailer,5.0,3.285193,1.77284
+Cold and flu,Household & personal care,Private,display_only,104.0,63.33665,18.204774
+Cold and flu,Household & personal care,Private,mailer_only,42.0,34.201188,20.236514
+Condiments and sauces,Pantry,National,after_promo,598.0,505.183252,346.496518
+Condiments and sauces,Pantry,National,any_promo,2362.0,1697.548012,474.223095
+Condiments and sauces,Pantry,National,display_and_mailer,741.0,680.129196,89.714375
+Condiments and sauces,Pantry,National,display_only,1371.0,984.186936,341.34275
+Condiments and sauces,Pantry,National,mailer_only,250.0,233.812325,87.242818
+Condiments and sauces,Pantry,Private,after_promo,208.0,167.382115,130.68755
+Condiments and sauces,Pantry,Private,any_promo,598.0,331.670053,155.452651
+Condiments and sauces,Pantry,Private,display_and_mailer,48.0,41.548302,13.236912
+Condiments and sauces,Pantry,Private,display_only,494.0,260.0669,107.961237
+Condiments and sauces,Pantry,Private,mailer_only,56.0,52.476437,43.010851
+Cooked chicken (deli),Deli,National,after_promo,32.0,24.362699,17.059729
+Cooked chicken (deli),Deli,National,any_promo,23.0,20.368491,11.605818
+Cooked chicken (deli),Deli,National,mailer_only,23.0,20.368491,11.605818
+Cooked chicken (deli),Deli,Private,after_promo,759.0,438.354647,351.072474
+Cooked chicken (deli),Deli,Private,any_promo,698.0,441.725175,254.938151
+Cooked chicken (deli),Deli,Private,mailer_only,698.0,441.725175,254.938151
+Cookies,Snacks & sweets,National,after_promo,1160.0,767.470467,589.71148
+Cookies,Snacks & sweets,National,any_promo,3115.0,1833.502861,578.434712
+Cookies,Snacks & sweets,National,display_and_mailer,1054.0,774.584352,185.928546
+Cookies,Snacks & sweets,National,display_only,1270.0,828.970562,303.773499
+Cookies,Snacks & sweets,National,mailer_only,791.0,637.034879,216.104995
+Cookies,Snacks & sweets,Private,after_promo,313.0,236.164924,215.534946
+Cookies,Snacks & sweets,Private,any_promo,635.0,367.897528,202.687285
+Cookies,Snacks & sweets,Private,display_and_mailer,17.0,14.027359,10.442574
+Cookies,Snacks & sweets,Private,display_only,528.0,297.791333,138.362361
+Cookies,Snacks & sweets,Private,mailer_only,90.0,82.217414,70.443474
+Cooking oil,Pantry,National,after_promo,72.0,66.332535,38.26982
+Cooking oil,Pantry,National,any_promo,91.0,82.555832,30.459805
+Cooking oil,Pantry,National,display_and_mailer,10.0,9.791778,1.623826
+Cooking oil,Pantry,National,display_only,53.0,47.140599,16.646722
+Cooking oil,Pantry,National,mailer_only,28.0,27.159528,12.773612
+Cooking oil,Pantry,Private,after_promo,249.0,197.32956,168.571373
+Cooking oil,Pantry,Private,any_promo,652.0,376.79518,241.926306
+Cooking oil,Pantry,Private,display_and_mailer,83.0,71.844834,44.336547
+Cooking oil,Pantry,Private,display_only,432.0,232.55394,148.7806
+Cooking oil,Pantry,Private,mailer_only,137.0,125.87734,82.805422
+Crackers,Snacks & sweets,National,after_promo,1972.0,1175.52265,921.236378
+Crackers,Snacks & sweets,National,any_promo,5315.0,2608.134539,1025.265374
+Crackers,Snacks & sweets,National,display_and_mailer,1710.0,1091.793758,345.39649
+Crackers,Snacks & sweets,National,display_only,1916.0,1162.814179,462.288836
+Crackers,Snacks & sweets,National,mailer_only,1689.0,1121.976501,520.974374
+Crackers,Snacks & sweets,Private,after_promo,549.0,353.968418,314.785339
+Crackers,Snacks & sweets,Private,any_promo,1108.0,513.758448,332.846537
+Crackers,Snacks & sweets,Private,display_and_mailer,260.0,172.883565,88.320261
+Crackers,Snacks & sweets,Private,display_only,670.0,343.618711,204.691752
+Crackers,Snacks & sweets,Private,mailer_only,178.0,147.283924,139.199589
+Cream and cottage cheese,Dairy & eggs,National,after_promo,138.0,113.310733,58.238636
+Cream and cottage cheese,Dairy & eggs,National,any_promo,165.0,131.909071,43.968147
+Cream and cottage cheese,Dairy & eggs,National,display_and_mailer,16.0,14.880694,4.771471
+Cream and cottage cheese,Dairy & eggs,National,display_only,57.0,46.647748,12.628394
+Cream and cottage cheese,Dairy & eggs,National,mailer_only,92.0,82.439687,30.008452
+Cream and cottage cheese,Dairy & eggs,Private,after_promo,2105.0,858.086988,976.920545
+Cream and cottage cheese,Dairy & eggs,Private,any_promo,3872.0,1507.46412,848.661045
+Cream and cottage cheese,Dairy & eggs,Private,display_and_mailer,744.0,450.070914,193.692314
+Cream and cottage cheese,Dairy & eggs,Private,display_only,67.0,49.064814,45.660207
+Cream and cottage cheese,Dairy & eggs,Private,mailer_only,3061.0,1271.441649,746.227618
+Deli cheese,Deli,National,after_promo,1102.0,726.019623,608.477289
+Deli cheese,Deli,National,any_promo,682.0,527.130213,392.819282
+Deli cheese,Deli,National,display_only,7.0,3.54186,2.840859
+Deli cheese,Deli,National,mailer_only,675.0,523.610552,389.97948
+Deli cheese,Deli,Private,after_promo,7.0,6.515061,6.435526
+Deli cheese,Deli,Private,any_promo,16.0,15.319392,4.001705
+Deli cheese,Deli,Private,display_and_mailer,1.0,0.977778,0.093318
+Deli cheese,Deli,Private,display_only,1.0,0.916667,1.612925
+Deli cheese,Deli,Private,mailer_only,14.0,13.680676,2.306474
+Deli meat,Deli,National,after_promo,1885.0,1093.016589,691.576886
+Deli meat,Deli,National,any_promo,2898.0,1170.491712,473.922516
+Deli meat,Deli,National,display_and_mailer,2.0,1.0,0.022222
+Deli meat,Deli,National,display_only,19.0,10.140744,6.897901
+Deli meat,Deli,National,mailer_only,2877.0,1160.320015,467.004264
+Deli meat,Deli,Private,after_promo,7.0,6.25395,5.166184
+Deli meat,Deli,Private,any_promo,6.0,4.253582,3.241157
+Deli meat,Deli,Private,display_only,5.0,3.277972,0.822738
+Deli meat,Deli,Private,mailer_only,1.0,0.97561,2.418419
+Deli salads and dips,Deli,National,after_promo,82.0,72.622862,52.803609
+Deli salads and dips,Deli,National,any_promo,75.0,64.027186,38.632139
+Deli salads and dips,Deli,National,display_and_mailer,1.0,0.967742,0.0
+Deli salads and dips,Deli,National,display_only,28.0,20.228915,10.712536
+Deli salads and dips,Deli,National,mailer_only,46.0,43.04036,27.925713
+Deli salads and dips,Deli,Private,after_promo,378.0,257.045675,220.101993
+Deli salads and dips,Deli,Private,any_promo,481.0,339.967724,161.164616
+Deli salads and dips,Deli,Private,display_and_mailer,29.0,23.160913,9.171211
+Deli salads and dips,Deli,Private,display_only,50.0,24.483284,22.689514
+Deli salads and dips,Deli,Private,mailer_only,402.0,312.40935,142.065827
+Dessert mixes,Pantry,National,after_promo,513.0,339.263439,219.949134
+Dessert mixes,Pantry,National,any_promo,1341.0,805.153949,203.275646
+Dessert mixes,Pantry,National,display_and_mailer,324.0,268.156796,25.407797
+Dessert mixes,Pantry,National,display_only,507.0,364.428508,68.917214
+Dessert mixes,Pantry,National,mailer_only,510.0,365.326956,133.602706
+Dessert mixes,Pantry,Private,after_promo,14.0,11.874515,12.18862
+Dessert mixes,Pantry,Private,any_promo,65.0,52.641091,16.695197
+Dessert mixes,Pantry,Private,display_only,65.0,52.641091,16.695197
+Diapers,Household & personal care,National,after_promo,296.0,215.123371,167.492781
+Diapers,Household & personal care,National,any_promo,450.0,324.308928,149.616274
+Diapers,Household & personal care,National,display_and_mailer,97.0,83.062673,25.997971
+Diapers,Household & personal care,National,display_only,74.0,59.33029,32.12048
+Diapers,Household & personal care,National,mailer_only,279.0,225.489612,108.801693
+Diapers,Household & personal care,Private,after_promo,70.0,61.675755,54.806182
+Diapers,Household & personal care,Private,any_promo,59.0,50.284393,33.562999
+Diapers,Household & personal care,Private,display_and_mailer,5.0,4.850287,3.126054
+Diapers,Household & personal care,Private,display_only,18.0,13.068618,7.6543
+Diapers,Household & personal care,Private,mailer_only,36.0,33.939806,23.508715
+Dinner mixes,Pantry,National,after_promo,1056.0,897.669168,768.062573
+Dinner mixes,Pantry,National,any_promo,2252.0,1870.516057,662.698509
+Dinner mixes,Pantry,National,display_and_mailer,561.0,532.357878,131.904743
+Dinner mixes,Pantry,National,display_only,943.0,781.75536,288.682833
+Dinner mixes,Pantry,National,mailer_only,748.0,698.48682,296.314097
+Dinner mixes,Pantry,Private,after_promo,324.0,274.118058,226.283053
+Dinner mixes,Pantry,Private,any_promo,891.0,647.149435,262.187646
+Dinner mixes,Pantry,Private,display_and_mailer,188.0,175.6646,38.852513
+Dinner mixes,Pantry,Private,display_only,467.0,342.284533,150.776833
+Dinner mixes,Pantry,Private,mailer_only,236.0,220.040111,96.688924
+Dinner sausage,Meat & seafood,National,after_promo,1671.0,755.902396,647.284176
+Dinner sausage,Meat & seafood,National,any_promo,3474.0,1702.06652,547.947026
+Dinner sausage,Meat & seafood,National,display_and_mailer,1181.0,836.580968,154.89029
+Dinner sausage,Meat & seafood,National,display_only,484.0,290.799521,110.341453
+Dinner sausage,Meat & seafood,National,mailer_only,1809.0,1118.872554,430.255537
+Dinner sausage,Meat & seafood,Private,after_promo,240.0,120.709048,116.26295
+Dinner sausage,Meat & seafood,Private,any_promo,374.0,208.912958,83.107305
+Dinner sausage,Meat & seafood,Private,display_and_mailer,105.0,87.900261,19.616442
+Dinner sausage,Meat & seafood,Private,display_only,68.0,29.402825,11.957631
+Dinner sausage,Meat & seafood,Private,mailer_only,201.0,139.87069,66.010152
+Domestic wine,Drinks,National,after_promo,215.0,156.378578,111.711715
+Domestic wine,Drinks,National,any_promo,604.0,309.699873,164.094193
+Domestic wine,Drinks,National,display_and_mailer,7.0,6.539137,3.087489
+Domestic wine,Drinks,National,display_only,583.0,296.118535,158.040951
+Domestic wine,Drinks,National,mailer_only,14.0,13.484069,6.284747
+Donuts and pastries,Bakery,National,after_promo,723.0,600.315114,516.682883
+Donuts and pastries,Bakery,National,any_promo,727.0,610.922766,285.700106
+Donuts and pastries,Bakery,National,display_and_mailer,18.0,16.892945,0.626862
+Donuts and pastries,Bakery,National,display_only,85.0,42.151469,8.908393
+Donuts and pastries,Bakery,National,mailer_only,624.0,557.084025,276.415521
+Donuts and pastries,Bakery,Private,after_promo,316.0,212.685715,142.38217
+Donuts and pastries,Bakery,Private,any_promo,772.0,543.984412,113.515906
+Donuts and pastries,Bakery,Private,display_and_mailer,77.0,64.339465,8.042694
+Donuts and pastries,Bakery,Private,display_only,53.0,29.696285,9.304273
+Donuts and pastries,Bakery,Private,mailer_only,642.0,488.17544,103.485837
+"Dry beans, rice and potatoes",Pantry,National,after_promo,1401.0,1113.600737,834.742912
+"Dry beans, rice and potatoes",Pantry,National,any_promo,1626.0,1372.232985,558.917958
+"Dry beans, rice and potatoes",Pantry,National,display_and_mailer,275.0,260.212775,63.002658
+"Dry beans, rice and potatoes",Pantry,National,display_only,312.0,268.928198,109.487284
+"Dry beans, rice and potatoes",Pantry,National,mailer_only,1039.0,923.109633,416.711775
+"Dry beans, rice and potatoes",Pantry,Private,after_promo,17.0,15.238151,18.776973
+"Dry beans, rice and potatoes",Pantry,Private,any_promo,48.0,39.335286,24.614013
+"Dry beans, rice and potatoes",Pantry,Private,display_only,45.0,36.395286,23.39034
+"Dry beans, rice and potatoes",Pantry,Private,mailer_only,3.0,2.94,1.223673
+Dry sauces and gravy,Pantry,National,after_promo,110.0,103.984917,34.959278
+Dry sauces and gravy,Pantry,National,any_promo,349.0,308.092454,51.118051
+Dry sauces and gravy,Pantry,National,display_and_mailer,72.0,69.162473,5.740015
+Dry sauces and gravy,Pantry,National,display_only,199.0,175.491001,34.412385
+Dry sauces and gravy,Pantry,National,mailer_only,78.0,75.21409,11.823686
+Dry sauces and gravy,Pantry,Private,after_promo,48.0,38.974435,50.881332
+Dry sauces and gravy,Pantry,Private,any_promo,159.0,115.809835,59.416704
+Dry sauces and gravy,Pantry,Private,display_only,159.0,115.809835,59.416704
+Eggs,Dairy & eggs,National,after_promo,40.0,36.018751,14.852344
+Eggs,Dairy & eggs,National,any_promo,24.0,22.19142,8.18745
+Eggs,Dairy & eggs,National,display_and_mailer,0.0,0.0,0.086957
+Eggs,Dairy & eggs,National,display_only,10.0,9.34342,1.560775
+Eggs,Dairy & eggs,National,mailer_only,14.0,13.379079,6.597053
+Eggs,Dairy & eggs,Private,after_promo,2908.0,1756.046361,1631.785983
+Eggs,Dairy & eggs,Private,any_promo,6267.0,4077.674639,1485.509237
+Eggs,Dairy & eggs,Private,display_and_mailer,3242.0,2532.208029,743.342427
+Eggs,Dairy & eggs,Private,display_only,999.0,655.878932,411.675688
+Eggs,Dairy & eggs,Private,mailer_only,2026.0,1656.589106,670.889415
+Food wraps and trash bags,Household & personal care,National,after_promo,256.0,225.58603,178.365898
+Food wraps and trash bags,Household & personal care,National,any_promo,441.0,367.630723,162.480281
+Food wraps and trash bags,Household & personal care,National,display_and_mailer,23.0,22.284787,3.971974
+Food wraps and trash bags,Household & personal care,National,display_only,289.0,234.871627,86.360133
+Food wraps and trash bags,Household & personal care,National,mailer_only,129.0,123.118715,77.028322
+Food wraps and trash bags,Household & personal care,Private,after_promo,156.0,142.89249,104.204057
+Food wraps and trash bags,Household & personal care,Private,any_promo,208.0,179.791635,83.842603
+Food wraps and trash bags,Household & personal care,Private,display_and_mailer,5.0,4.896114,1.962888
+Food wraps and trash bags,Household & personal care,Private,display_only,116.0,91.668167,51.069775
+Food wraps and trash bags,Household & personal care,Private,mailer_only,87.0,84.527537,31.494386
+Fresh vegetables,Fresh produce,National,after_promo,900.0,759.257782,678.115917
+Fresh vegetables,Fresh produce,National,any_promo,881.0,788.491242,407.089909
+Fresh vegetables,Fresh produce,National,display_only,20.0,16.162264,17.709058
+Fresh vegetables,Fresh produce,National,mailer_only,861.0,772.328979,389.388944
+Fresh vegetables,Fresh produce,Private,after_promo,44.0,39.635681,35.053344
+Fresh vegetables,Fresh produce,Private,any_promo,59.0,46.098286,21.656165
+Fresh vegetables,Fresh produce,Private,display_and_mailer,1.0,0.9,0.4
+Fresh vegetables,Fresh produce,Private,display_only,17.0,7.569548,4.9332
+Fresh vegetables,Fresh produce,Private,mailer_only,41.0,39.425325,16.909091
+Frozen bread and dough,Frozen,National,after_promo,405.0,328.768222,307.727657
+Frozen bread and dough,Frozen,National,any_promo,516.0,429.258867,225.533249
+Frozen bread and dough,Frozen,National,display_and_mailer,84.0,79.083714,31.157501
+Frozen bread and dough,Frozen,National,display_only,152.0,118.693824,46.554486
+Frozen bread and dough,Frozen,National,mailer_only,280.0,252.769392,161.638249
+Frozen bread and dough,Frozen,Private,after_promo,6.0,5.649059,3.356918
+Frozen bread and dough,Frozen,Private,any_promo,10.0,9.174206,3.308816
+Frozen bread and dough,Frozen,Private,display_only,10.0,9.174206,3.308816
+Frozen breakfast,Frozen,National,after_promo,796.0,456.724069,464.273553
+Frozen breakfast,Frozen,National,any_promo,1244.0,744.286562,413.748393
+Frozen breakfast,Frozen,National,display_and_mailer,270.0,229.284479,82.929866
+Frozen breakfast,Frozen,National,display_only,171.0,122.782011,57.55502
+Frozen breakfast,Frozen,National,mailer_only,803.0,498.787991,325.043501
+Frozen breakfast,Frozen,Private,after_promo,197.0,139.09746,125.614338
+Frozen breakfast,Frozen,Private,any_promo,347.0,203.041586,92.035868
+Frozen breakfast,Frozen,Private,display_and_mailer,82.0,69.483659,17.764773
+Frozen breakfast,Frozen,Private,display_only,205.0,112.907403,50.297171
+Frozen breakfast,Frozen,Private,mailer_only,60.0,54.277323,35.700924
+Frozen dinners,Frozen,National,after_promo,7386.0,5003.721925,4614.954011
+Frozen dinners,Frozen,National,any_promo,13450.0,8796.308623,3990.376227
+Frozen dinners,Frozen,National,display_and_mailer,3060.0,2512.764352,750.323379
+Frozen dinners,Frozen,National,display_only,1746.0,1022.371619,452.167414
+Frozen dinners,Frozen,National,mailer_only,8644.0,6409.936484,3245.628648
+Frozen dinners,Frozen,Private,after_promo,30.0,28.648459,17.716934
+Frozen dinners,Frozen,Private,any_promo,60.0,57.5,9.434133
+Frozen dinners,Frozen,Private,display_and_mailer,11.0,10.771667,0.548068
+Frozen dinners,Frozen,Private,display_only,7.0,6.02,1.313017
+Frozen dinners,Frozen,Private,mailer_only,42.0,41.158776,7.580833
+Frozen pies and desserts,Frozen,National,after_promo,472.0,376.65047,211.69682
+Frozen pies and desserts,Frozen,National,any_promo,1222.0,915.036268,236.342101
+Frozen pies and desserts,Frozen,National,display_and_mailer,399.0,351.857759,61.269379
+Frozen pies and desserts,Frozen,National,display_only,359.0,303.617692,72.988426
+Frozen pies and desserts,Frozen,National,mailer_only,464.0,397.596759,131.356657
+Frozen pies and desserts,Frozen,Private,after_promo,125.0,110.009661,59.755494
+Frozen pies and desserts,Frozen,Private,any_promo,237.0,184.514537,71.213128
+Frozen pies and desserts,Frozen,Private,display_and_mailer,49.0,45.182601,7.988928
+Frozen pies and desserts,Frozen,Private,display_only,95.0,70.145483,32.583808
+Frozen pies and desserts,Frozen,Private,mailer_only,93.0,86.331584,36.310641
+Frozen pizza,Frozen,National,after_promo,5196.0,2624.764009,2355.631776
+Frozen pizza,Frozen,National,any_promo,10782.0,5101.131214,2215.93139
+Frozen pizza,Frozen,National,display_and_mailer,3099.0,2043.264143,638.761273
+Frozen pizza,Frozen,National,display_only,2542.0,1334.515499,643.249949
+Frozen pizza,Frozen,National,mailer_only,5141.0,3112.886638,1548.669568
+Frozen pizza,Frozen,Private,after_promo,579.0,488.337058,268.845588
+Frozen pizza,Frozen,Private,any_promo,773.0,660.870841,225.072475
+Frozen pizza,Frozen,Private,display_and_mailer,208.0,197.739412,41.708823
+Frozen pizza,Frozen,Private,display_only,325.0,295.362514,81.94507
+Frozen pizza,Frozen,Private,mailer_only,240.0,222.06224,117.963882
+Frozen potatoes,Frozen,National,after_promo,564.0,392.764262,292.763267
+Frozen potatoes,Frozen,National,any_promo,641.0,457.552228,227.733126
+Frozen potatoes,Frozen,National,display_and_mailer,121.0,106.740138,29.306866
+Frozen potatoes,Frozen,National,display_only,87.0,69.497213,34.098383
+Frozen potatoes,Frozen,National,mailer_only,433.0,341.857774,187.427694
+Frozen potatoes,Frozen,Private,after_promo,257.0,219.470369,221.26201
+Frozen potatoes,Frozen,Private,any_promo,329.0,293.232108,136.744531
+Frozen potatoes,Frozen,Private,display_and_mailer,109.0,103.615479,30.129238
+Frozen potatoes,Frozen,Private,display_only,65.0,54.600669,29.40107
+Frozen potatoes,Frozen,Private,mailer_only,155.0,146.041646,82.774973
+Frozen prepared meat,Meat & seafood,National,after_promo,794.0,566.932942,468.779262
+Frozen prepared meat,Meat & seafood,National,any_promo,1378.0,956.173956,367.115372
+Frozen prepared meat,Meat & seafood,National,display_and_mailer,239.0,204.039341,40.109053
+Frozen prepared meat,Meat & seafood,National,display_only,396.0,256.465424,114.033813
+Frozen prepared meat,Meat & seafood,National,mailer_only,743.0,614.0171,251.011637
+Frozen prepared meat,Meat & seafood,Private,after_promo,101.0,71.284338,69.427454
+Frozen prepared meat,Meat & seafood,Private,any_promo,163.0,108.774266,67.535942
+Frozen prepared meat,Meat & seafood,Private,display_and_mailer,22.0,20.070431,11.555318
+Frozen prepared meat,Meat & seafood,Private,display_only,99.0,68.983927,29.838398
+Frozen prepared meat,Meat & seafood,Private,mailer_only,42.0,33.44187,32.348826
+Frozen seafood,Meat & seafood,National,after_promo,283.0,197.022126,183.660398
+Frozen seafood,Meat & seafood,National,any_promo,836.0,511.247452,198.789542
+Frozen seafood,Meat & seafood,National,display_and_mailer,231.0,180.659005,24.2376
+Frozen seafood,Meat & seafood,National,display_only,119.0,65.569116,26.215547
+Frozen seafood,Meat & seafood,National,mailer_only,486.0,357.584829,169.575483
+Frozen seafood,Meat & seafood,Private,after_promo,659.0,403.411964,336.539738
+Frozen seafood,Meat & seafood,Private,any_promo,1661.0,786.491343,330.89467
+Frozen seafood,Meat & seafood,Private,display_and_mailer,378.0,273.066338,65.196355
+Frozen seafood,Meat & seafood,Private,display_only,739.0,316.508459,166.782097
+Frozen seafood,Meat & seafood,Private,mailer_only,544.0,424.411477,187.630701
+Frozen vegetables,Frozen,National,after_promo,862.0,641.317946,582.458763
+Frozen vegetables,Frozen,National,any_promo,1452.0,1078.244817,485.855817
+Frozen vegetables,Frozen,National,display_and_mailer,409.0,362.890891,81.655619
+Frozen vegetables,Frozen,National,display_only,68.0,62.654038,36.110068
+Frozen vegetables,Frozen,National,mailer_only,975.0,754.079222,402.668895
+Frozen vegetables,Frozen,Private,after_promo,2839.0,839.425857,1066.781807
+Frozen vegetables,Frozen,Private,any_promo,4444.0,1270.838875,1019.314036
+Frozen vegetables,Frozen,Private,display_and_mailer,958.0,457.908442,263.950984
+Frozen vegetables,Frozen,Private,display_only,432.0,204.021957,165.609782
+Frozen vegetables,Frozen,Private,mailer_only,3054.0,1097.332553,917.189991
+Hair care,Household & personal care,National,after_promo,772.0,626.533789,430.735946
+Hair care,Household & personal care,National,any_promo,955.0,778.92713,331.529684
+Hair care,Household & personal care,National,display_and_mailer,94.0,86.356641,29.724314
+Hair care,Household & personal care,National,display_only,359.0,292.363037,112.123788
+Hair care,Household & personal care,National,mailer_only,502.0,455.290689,213.455304
+Hair care,Household & personal care,Private,after_promo,0.0,0.0,0.462255
+Hair care,Household & personal care,Private,any_promo,0.0,0.0,0.238095
+Hair care,Household & personal care,Private,mailer_only,0.0,0.0,0.238095
+Heat-and-serve meals,Meat & seafood,National,after_promo,691.0,329.950739,315.088457
+Heat-and-serve meals,Meat & seafood,National,any_promo,1237.0,508.380863,242.009759
+Heat-and-serve meals,Meat & seafood,National,display_and_mailer,322.0,201.015938,51.202762
+Heat-and-serve meals,Meat & seafood,National,display_only,425.0,123.269532,84.357144
+Heat-and-serve meals,Meat & seafood,National,mailer_only,490.0,336.602194,183.404829
+Heat-and-serve meals,Meat & seafood,Private,after_promo,72.0,44.994089,40.185875
+Heat-and-serve meals,Meat & seafood,Private,any_promo,129.0,73.811067,37.87885
+Heat-and-serve meals,Meat & seafood,Private,display_and_mailer,16.0,13.713782,4.819741
+Heat-and-serve meals,Meat & seafood,Private,display_only,34.0,19.274639,9.615467
+Heat-and-serve meals,Meat & seafood,Private,mailer_only,79.0,54.036181,29.433366
+Hot dogs,Meat & seafood,National,after_promo,1919.0,861.815931,850.06317
+Hot dogs,Meat & seafood,National,any_promo,4514.0,2420.271736,678.706545
+Hot dogs,Meat & seafood,National,display_and_mailer,2085.0,1445.35605,274.395974
+Hot dogs,Meat & seafood,National,display_only,824.0,484.8783,141.234619
+Hot dogs,Meat & seafood,National,mailer_only,1605.0,1112.48226,467.285813
+Hot dogs,Meat & seafood,Private,after_promo,9.0,7.543625,14.45846
+Hot dogs,Meat & seafood,Private,any_promo,182.0,153.589146,10.124966
+Hot dogs,Meat & seafood,Private,display_and_mailer,123.0,109.333472,4.343309
+Hot dogs,Meat & seafood,Private,display_only,7.0,6.512558,4.66977
+Hot dogs,Meat & seafood,Private,mailer_only,52.0,49.722212,1.829879
+Ice cream,Frozen,National,after_promo,1463.0,867.00361,635.383106
+Ice cream,Frozen,National,any_promo,3879.0,2796.630074,538.309463
+Ice cream,Frozen,National,display_and_mailer,1287.0,1145.786878,126.309744
+Ice cream,Frozen,National,display_only,447.0,311.105944,141.83264
+Ice cream,Frozen,National,mailer_only,2145.0,1662.085689,344.061259
+Ice cream,Frozen,Private,after_promo,1530.0,695.264223,676.172015
+Ice cream,Frozen,Private,any_promo,3616.0,1887.998632,567.872798
+Ice cream,Frozen,Private,display_and_mailer,1294.0,971.196481,193.071506
+Ice cream,Frozen,Private,display_only,251.0,159.344835,93.91842
+Ice cream,Frozen,Private,mailer_only,2071.0,1171.990019,426.282217
+Ice cream bars,Frozen,National,after_promo,385.0,319.443347,292.71493
+Ice cream bars,Frozen,National,any_promo,706.0,580.17814,214.076899
+Ice cream bars,Frozen,National,display_and_mailer,132.0,125.40947,27.242175
+Ice cream bars,Frozen,National,display_only,259.0,208.939513,66.903038
+Ice cream bars,Frozen,National,mailer_only,315.0,288.138184,132.810607
+Ice cream bars,Frozen,Private,after_promo,901.0,595.419963,539.610302
+Ice cream bars,Frozen,Private,any_promo,1792.0,1070.188974,475.384479
+Ice cream bars,Frozen,Private,display_and_mailer,466.0,394.43573,80.893259
+Ice cream bars,Frozen,Private,display_only,791.0,454.74443,204.820674
+Ice cream bars,Frozen,Private,mailer_only,535.0,447.954455,290.915762
+Laundry detergent,Household & personal care,National,after_promo,722.0,540.606684,439.385339
+Laundry detergent,Household & personal care,National,any_promo,1233.0,942.032401,362.658704
+Laundry detergent,Household & personal care,National,display_and_mailer,397.0,355.979767,93.40975
+Laundry detergent,Household & personal care,National,display_only,234.0,195.945048,82.111962
+Laundry detergent,Household & personal care,National,mailer_only,602.0,498.495524,227.130529
+Laundry detergent,Household & personal care,Private,after_promo,5.0,3.94043,2.580681
+Laundry detergent,Household & personal care,Private,any_promo,7.0,4.263821,1.84386
+Laundry detergent,Household & personal care,Private,display_and_mailer,1.0,0.8,0.322222
+Laundry detergent,Household & personal care,Private,display_only,6.0,4.122409,0.333333
+Laundry detergent,Household & personal care,Private,mailer_only,0.0,0.0,1.229971
+Lunch meat,Meat & seafood,National,after_promo,2316.0,1632.99312,1663.82003
+Lunch meat,Meat & seafood,National,any_promo,5474.0,4348.323884,1127.230387
+Lunch meat,Meat & seafood,National,display_and_mailer,1761.0,1576.003093,206.81179
+Lunch meat,Meat & seafood,National,display_only,424.0,313.126082,125.364071
+Lunch meat,Meat & seafood,National,mailer_only,3289.0,2782.515358,877.917577
+Lunch meat,Meat & seafood,Private,after_promo,799.0,539.769608,558.397457
+Lunch meat,Meat & seafood,Private,any_promo,1272.0,955.529087,422.955433
+Lunch meat,Meat & seafood,Private,display_and_mailer,360.0,314.889244,77.157
+Lunch meat,Meat & seafood,Private,display_only,176.0,135.094443,64.969388
+Lunch meat,Meat & seafood,Private,mailer_only,736.0,605.156077,327.724563
+Makeup,Household & personal care,National,after_promo,285.0,224.641201,151.091693
+Makeup,Household & personal care,National,any_promo,661.0,564.897136,127.293083
+Makeup,Household & personal care,National,display_and_mailer,4.0,3.713879,0.696118
+Makeup,Household & personal care,National,display_only,20.0,16.415113,5.208232
+Makeup,Household & personal care,National,mailer_only,637.0,547.630615,123.356004
+Makeup,Household & personal care,Private,after_promo,2.0,1.918367,1.365214
+Makeup,Household & personal care,Private,any_promo,3.0,2.723039,0.697042
+Makeup,Household & personal care,Private,display_only,1.0,0.764706,0.151587
+Makeup,Household & personal care,Private,mailer_only,2.0,1.958333,0.545455
+Margarine,Dairy & eggs,National,after_promo,701.0,607.123526,535.25643
+Margarine,Dairy & eggs,National,any_promo,944.0,766.862755,345.497265
+Margarine,Dairy & eggs,National,display_and_mailer,178.0,170.903319,56.902683
+Margarine,Dairy & eggs,National,display_only,265.0,156.940848,71.579694
+Margarine,Dairy & eggs,National,mailer_only,501.0,463.439494,227.517889
+Margarine,Dairy & eggs,Private,after_promo,34.0,31.515801,36.405401
+Margarine,Dairy & eggs,Private,any_promo,27.0,23.428943,23.106091
+Margarine,Dairy & eggs,Private,display_and_mailer,5.0,4.897447,2.485046
+Margarine,Dairy & eggs,Private,display_only,19.0,15.769861,10.052722
+Margarine,Dairy & eggs,Private,mailer_only,3.0,2.94,10.795166
+Mexican food,Pantry,National,after_promo,320.0,291.310156,266.191364
+Mexican food,Pantry,National,any_promo,400.0,342.811004,175.059493
+Mexican food,Pantry,National,display_and_mailer,19.0,18.57749,4.981565
+Mexican food,Pantry,National,display_only,170.0,122.703077,60.839677
+Mexican food,Pantry,National,mailer_only,211.0,203.670536,110.376123
+Mexican food,Pantry,Private,after_promo,99.0,83.547718,73.281039
+Mexican food,Pantry,Private,any_promo,149.0,105.678404,57.251763
+Mexican food,Pantry,Private,display_and_mailer,18.0,15.107336,4.53525
+Mexican food,Pantry,Private,display_only,85.0,56.587097,33.035636
+Mexican food,Pantry,Private,mailer_only,46.0,42.678574,22.215377
+Milk,Dairy & eggs,National,after_promo,139.0,125.9417,115.144572
+Milk,Dairy & eggs,National,any_promo,117.0,110.789248,63.575076
+Milk,Dairy & eggs,National,display_and_mailer,3.0,2.908562,3.509971
+Milk,Dairy & eggs,National,display_only,28.0,27.111558,9.925841
+Milk,Dairy & eggs,National,mailer_only,86.0,81.08366,50.337045
+Milk,Dairy & eggs,Private,after_promo,10105.0,4375.539951,3721.662764
+Milk,Dairy & eggs,Private,any_promo,31334.0,10712.69735,3378.698145
+Milk,Dairy & eggs,Private,display_and_mailer,1662.0,696.194676,259.165179
+Milk,Dairy & eggs,Private,display_only,2308.0,456.890991,443.290794
+Milk,Dairy & eggs,Private,mailer_only,27364.0,10362.469985,3083.45379
+Nutrition bars,Snacks & sweets,National,after_promo,578.0,450.379877,275.34797
+Nutrition bars,Snacks & sweets,National,any_promo,692.0,513.692661,213.2986
+Nutrition bars,Snacks & sweets,National,display_and_mailer,52.0,46.393065,11.166733
+Nutrition bars,Snacks & sweets,National,display_only,320.0,217.888005,81.855059
+Nutrition bars,Snacks & sweets,National,mailer_only,320.0,285.682201,132.791617
+Oral care,Household & personal care,National,after_promo,653.0,535.865543,264.200322
+Oral care,Household & personal care,National,any_promo,1067.0,822.636763,248.078215
+Oral care,Household & personal care,National,display_and_mailer,259.0,242.134022,30.823347
+Oral care,Household & personal care,National,display_only,437.0,338.812802,113.751648
+Oral care,Household & personal care,National,mailer_only,371.0,327.137268,129.47762
+Oral care,Household & personal care,Private,after_promo,45.0,42.372989,12.874213
+Oral care,Household & personal care,Private,any_promo,50.0,46.285152,10.104612
+Oral care,Household & personal care,Private,display_and_mailer,5.0,4.865148,0.54617
+Oral care,Household & personal care,Private,display_only,18.0,15.911196,5.347132
+Oral care,Household & personal care,Private,mailer_only,27.0,26.391347,4.416032
+Other meat,Meat & seafood,National,after_promo,409.0,211.766631,193.97706
+Other meat,Meat & seafood,National,any_promo,1023.0,396.702457,204.438734
+Other meat,Meat & seafood,National,display_and_mailer,230.0,144.931153,50.519233
+Other meat,Meat & seafood,National,display_only,480.0,175.034758,141.038197
+Other meat,Meat & seafood,National,mailer_only,313.0,225.637495,91.555674
+Other meat,Meat & seafood,Private,after_promo,601.0,308.598915,274.75126
+Other meat,Meat & seafood,Private,any_promo,1609.0,558.630095,310.691448
+Other meat,Meat & seafood,Private,display_and_mailer,387.0,226.917267,105.028186
+Other meat,Meat & seafood,Private,display_only,816.0,318.586566,192.956759
+Other meat,Meat & seafood,Private,mailer_only,406.0,269.916561,172.841736
+Packaged cakes,Bakery,National,after_promo,1591.0,1179.954475,1022.731773
+Packaged cakes,Bakery,National,any_promo,2813.0,2199.210983,730.059887
+Packaged cakes,Bakery,National,display_and_mailer,833.0,728.554098,184.851407
+Packaged cakes,Bakery,National,display_only,794.0,604.931712,205.003072
+Packaged cakes,Bakery,National,mailer_only,1186.0,1057.906389,405.899347
+Packaged cakes,Bakery,Private,after_promo,198.0,168.492321,131.346713
+Packaged cakes,Bakery,Private,any_promo,306.0,254.665624,103.487805
+Packaged cakes,Bakery,Private,display_and_mailer,3.0,2.9375,1.557378
+Packaged cakes,Bakery,Private,display_only,216.0,171.535415,49.558405
+Packaged cakes,Bakery,Private,mailer_only,87.0,83.285017,55.442653
+Packaged candy,Snacks & sweets,National,after_promo,2555.0,1949.670249,782.651937
+Packaged candy,Snacks & sweets,National,any_promo,7236.0,4500.18816,859.571359
+Packaged candy,Snacks & sweets,National,display_and_mailer,1626.0,1251.102485,111.499792
+Packaged candy,Snacks & sweets,National,display_only,3658.0,2496.776512,463.582306
+Packaged candy,Snacks & sweets,National,mailer_only,1952.0,1512.203093,389.09707
+Packaged candy,Snacks & sweets,Private,after_promo,63.0,55.150921,33.669549
+Packaged candy,Snacks & sweets,Private,any_promo,91.0,83.119402,23.546536
+Packaged candy,Snacks & sweets,Private,display_and_mailer,7.0,6.838485,0.787456
+Packaged candy,Snacks & sweets,Private,display_only,63.0,57.699,12.341244
+Packaged candy,Snacks & sweets,Private,mailer_only,21.0,20.30862,10.963909
+Packaged cheese,Dairy & eggs,National,after_promo,2633.0,1351.074634,1260.016103
+Packaged cheese,Dairy & eggs,National,any_promo,5987.0,3238.11055,1147.611737
+Packaged cheese,Dairy & eggs,National,display_and_mailer,2342.0,1674.485643,305.101035
+Packaged cheese,Dairy & eggs,National,display_only,771.0,537.707322,243.798623
+Packaged cheese,Dairy & eggs,National,mailer_only,2874.0,1641.088832,769.715733
+Packaged cheese,Dairy & eggs,Private,after_promo,7582.0,2707.591545,2640.076933
+Packaged cheese,Dairy & eggs,Private,any_promo,13322.0,4264.006573,2477.245331
+Packaged cheese,Dairy & eggs,Private,display_and_mailer,4136.0,1842.261013,708.928625
+Packaged cheese,Dairy & eggs,Private,display_only,1848.0,788.463368,476.931278
+Packaged cheese,Dairy & eggs,Private,mailer_only,7338.0,2967.720223,1991.56893
+Pain relief,Household & personal care,National,after_promo,101.0,85.943427,54.309341
+Pain relief,Household & personal care,National,any_promo,112.0,82.600206,38.937045
+Pain relief,Household & personal care,National,display_and_mailer,13.0,11.185462,2.112839
+Pain relief,Household & personal care,National,display_only,54.0,34.364244,11.368107
+Pain relief,Household & personal care,National,mailer_only,45.0,42.320461,26.620263
+Pain relief,Household & personal care,Private,after_promo,377.0,272.593598,140.928897
+Pain relief,Household & personal care,Private,any_promo,407.0,298.897281,110.57111
+Pain relief,Household & personal care,Private,display_and_mailer,45.0,38.791338,6.9029
+Pain relief,Household & personal care,Private,display_only,53.0,34.994382,17.13524
+Pain relief,Household & personal care,Private,mailer_only,309.0,251.357502,95.169275
+Paper towels,Household & personal care,National,after_promo,101.0,83.158154,72.0788
+Paper towels,Household & personal care,National,any_promo,339.0,287.763005,61.045375
+Paper towels,Household & personal care,National,display_and_mailer,173.0,161.582518,23.73013
+Paper towels,Household & personal care,National,display_only,82.0,63.824355,21.663046
+Paper towels,Household & personal care,National,mailer_only,84.0,79.152294,20.215748
+Paper towels,Household & personal care,Private,after_promo,366.0,327.114886,298.032243
+Paper towels,Household & personal care,Private,any_promo,552.0,494.993837,218.360365
+Paper towels,Household & personal care,Private,display_and_mailer,157.0,151.811151,54.834526
+Paper towels,Household & personal care,Private,display_only,223.0,194.808722,86.966329
+Paper towels,Household & personal care,Private,mailer_only,172.0,166.363018,83.469153
+Pasta sauce,Pantry,National,after_promo,671.0,567.192644,591.799824
+Pasta sauce,Pantry,National,any_promo,922.0,773.383854,496.585491
+Pasta sauce,Pantry,National,display_and_mailer,175.0,165.714076,56.564873
+Pasta sauce,Pantry,National,display_only,281.0,222.395948,116.77217
+Pasta sauce,Pantry,National,mailer_only,466.0,426.166596,345.992234
+Pasta sauce,Pantry,Private,after_promo,85.0,76.873022,53.341885
+Pasta sauce,Pantry,Private,any_promo,124.0,113.136441,33.821084
+Pasta sauce,Pantry,Private,display_and_mailer,31.0,30.027245,5.39716
+Pasta sauce,Pantry,Private,display_only,36.0,32.120976,9.663987
+Pasta sauce,Pantry,Private,mailer_only,57.0,54.112407,19.626934
+Peanut butter and jam,Pantry,National,after_promo,263.0,222.561915,188.650709
+Peanut butter and jam,Pantry,National,any_promo,262.0,223.314411,124.999302
+Peanut butter and jam,Pantry,National,display_and_mailer,30.0,27.96567,13.970035
+Peanut butter and jam,Pantry,National,display_only,66.0,55.023763,31.404218
+Peanut butter and jam,Pantry,National,mailer_only,166.0,151.576388,85.689431
+Peanut butter and jam,Pantry,Private,after_promo,227.0,142.615772,103.871122
+Peanut butter and jam,Pantry,Private,any_promo,813.0,297.272282,132.040209
+Peanut butter and jam,Pantry,Private,display_and_mailer,204.0,139.751619,37.590172
+Peanut butter and jam,Pantry,Private,display_only,509.0,189.706453,107.037457
+Peanut butter and jam,Pantry,Private,mailer_only,100.0,88.553196,27.103455
+Pork,Meat & seafood,National,after_promo,1645.0,591.354469,613.794048
+Pork,Meat & seafood,National,any_promo,4918.0,2083.348361,537.587038
+Pork,Meat & seafood,National,display_only,0.0,0.0,0.081667
+Pork,Meat & seafood,National,mailer_only,4918.0,2083.43018,537.505372
+Pork,Meat & seafood,Private,after_promo,12.0,9.996454,4.93517
+Pork,Meat & seafood,Private,any_promo,7.0,6.363636,3.021127
+Pork,Meat & seafood,Private,display_and_mailer,0.0,0.0,0.076316
+Pork,Meat & seafood,Private,display_only,0.0,0.0,0.552318
+Pork,Meat & seafood,Private,mailer_only,7.0,6.363636,2.472591
+Potatoes,Fresh produce,National,after_promo,127.0,115.297473,103.534883
+Potatoes,Fresh produce,National,any_promo,291.0,255.572452,88.472369
+Potatoes,Fresh produce,National,display_and_mailer,2.0,1.936946,1.167291
+Potatoes,Fresh produce,National,display_only,61.0,40.38063,24.754792
+Potatoes,Fresh produce,National,mailer_only,228.0,214.568389,63.655081
+Potatoes,Fresh produce,Private,after_promo,759.0,593.851319,387.902648
+Potatoes,Fresh produce,Private,any_promo,977.0,833.792952,273.750287
+Potatoes,Fresh produce,Private,display_and_mailer,20.0,18.787131,2.952689
+Potatoes,Fresh produce,Private,display_only,52.0,35.004432,18.755822
+Potatoes,Fresh produce,Private,mailer_only,905.0,795.883309,255.289849
+Powdered drinks,Drinks,National,after_promo,780.0,626.370026,549.029004
+Powdered drinks,Drinks,National,any_promo,2115.0,1322.552519,787.346607
+Powdered drinks,Drinks,National,display_and_mailer,55.0,49.069901,10.61867
+Powdered drinks,Drinks,National,display_only,1796.0,1117.037239,671.438809
+Powdered drinks,Drinks,National,mailer_only,264.0,210.135794,131.829763
+Powdered drinks,Drinks,Private,after_promo,46.0,37.174467,24.490122
+Powdered drinks,Drinks,Private,any_promo,65.0,47.318729,36.1656
+Powdered drinks,Drinks,Private,display_and_mailer,10.0,9.012901,2.120386
+Powdered drinks,Drinks,Private,display_only,37.0,28.514388,25.756926
+Powdered drinks,Drinks,Private,mailer_only,18.0,15.789224,9.832546
+Refrigerated dough,Dairy & eggs,National,after_promo,1463.0,1034.704011,845.837971
+Refrigerated dough,Dairy & eggs,National,any_promo,2872.0,1980.27651,752.25761
+Refrigerated dough,Dairy & eggs,National,display_and_mailer,536.0,461.22628,99.890693
+Refrigerated dough,Dairy & eggs,National,display_only,558.0,404.014236,96.877082
+Refrigerated dough,Dairy & eggs,National,mailer_only,1778.0,1341.568644,622.14704
+Refrigerated dough,Dairy & eggs,Private,after_promo,788.0,525.120409,371.046381
+Refrigerated dough,Dairy & eggs,Private,any_promo,1443.0,948.015018,317.995976
+Refrigerated dough,Dairy & eggs,Private,display_and_mailer,389.0,315.726656,65.497504
+Refrigerated dough,Dairy & eggs,Private,display_only,361.0,273.167884,63.422324
+Refrigerated dough,Dairy & eggs,Private,mailer_only,693.0,532.114574,235.210073
+Refrigerated juice,Drinks,National,after_promo,1699.0,1041.572531,845.381186
+Refrigerated juice,Drinks,National,any_promo,2853.0,1972.468839,680.274145
+Refrigerated juice,Drinks,National,display_and_mailer,899.0,763.290365,143.411359
+Refrigerated juice,Drinks,National,display_only,473.0,387.082149,116.478817
+Refrigerated juice,Drinks,National,mailer_only,1481.0,1085.55649,500.71401
+Refrigerated juice,Drinks,Private,after_promo,1561.0,838.135173,944.17771
+Refrigerated juice,Drinks,Private,any_promo,3564.0,1692.433299,767.356916
+Refrigerated juice,Drinks,Private,display_and_mailer,386.0,244.089029,62.293624
+Refrigerated juice,Drinks,Private,display_only,331.0,138.537154,114.11115
+Refrigerated juice,Drinks,Private,mailer_only,2847.0,1487.713687,651.443127
+Salad dressing,Pantry,National,after_promo,844.0,637.642102,546.9725
+Salad dressing,Pantry,National,any_promo,2245.0,1444.510799,572.489788
+Salad dressing,Pantry,National,display_and_mailer,786.0,570.309219,150.834887
+Salad dressing,Pantry,National,display_only,750.0,539.198891,222.829195
+Salad dressing,Pantry,National,mailer_only,709.0,588.778504,288.710372
+Salad dressing,Pantry,Private,after_promo,752.0,457.013583,405.041085
+Salad dressing,Pantry,Private,any_promo,941.0,577.623491,324.877764
+Salad dressing,Pantry,Private,display_and_mailer,178.0,142.184405,56.619323
+Salad dressing,Pantry,Private,display_only,307.0,192.523406,102.390732
+Salad dressing,Pantry,Private,mailer_only,456.0,353.713752,224.307616
+Salad mix,Fresh produce,National,after_promo,1739.0,676.399915,718.452854
+Salad mix,Fresh produce,National,any_promo,3663.0,1372.20208,589.151657
+Salad mix,Fresh produce,National,display_and_mailer,86.0,43.739652,9.415164
+Salad mix,Fresh produce,National,display_only,47.0,39.201498,18.085051
+Salad mix,Fresh produce,National,mailer_only,3530.0,1318.872266,570.433681
+Salad mix,Fresh produce,Private,after_promo,28.0,25.76,24.764114
+Salad mix,Fresh produce,Private,any_promo,24.0,23.021667,13.014898
+Salad mix,Fresh produce,Private,display_and_mailer,1.0,0.978723,0.340426
+Salad mix,Fresh produce,Private,display_only,0.0,0.0,0.085106
+Salad mix,Fresh produce,Private,mailer_only,23.0,22.063333,12.610426
+Shelf-stable juice,Drinks,National,after_promo,1216.0,950.671101,680.509239
+Shelf-stable juice,Drinks,National,any_promo,2174.0,1611.149508,683.46119
+Shelf-stable juice,Drinks,National,display_and_mailer,534.0,475.892835,147.088914
+Shelf-stable juice,Drinks,National,display_only,728.0,607.50462,201.994824
+Shelf-stable juice,Drinks,National,mailer_only,912.0,750.846362,424.761922
+Shelf-stable juice,Drinks,Private,after_promo,228.0,200.016584,169.269203
+Shelf-stable juice,Drinks,Private,any_promo,549.0,338.621156,146.22885
+Shelf-stable juice,Drinks,Private,display_and_mailer,139.0,124.403983,41.862336
+Shelf-stable juice,Drinks,Private,display_only,293.0,134.705741,58.676151
+Shelf-stable juice,Drinks,Private,mailer_only,117.0,111.360346,57.745312
+Soap,Household & personal care,National,after_promo,532.0,440.634958,230.090242
+Soap,Household & personal care,National,any_promo,644.0,505.91672,200.802957
+Soap,Household & personal care,National,display_and_mailer,103.0,96.391527,20.571282
+Soap,Household & personal care,National,display_only,367.0,290.155113,102.772267
+Soap,Household & personal care,National,mailer_only,174.0,159.909193,94.608236
+Soap,Household & personal care,Private,after_promo,49.0,42.855474,14.490226
+Soap,Household & personal care,Private,any_promo,90.0,70.734255,13.203802
+Soap,Household & personal care,Private,display_and_mailer,39.0,35.091408,1.763303
+Soap,Household & personal care,Private,display_only,27.0,22.076599,6.257283
+Soap,Household & personal care,Private,mailer_only,24.0,22.333252,6.404583
+Soft drinks,Drinks,National,after_promo,9201.0,4879.613815,4518.967662
+Soft drinks,Drinks,National,any_promo,31187.0,15188.034463,4178.566586
+Soft drinks,Drinks,National,display_and_mailer,15977.0,9544.345093,1841.690094
+Soft drinks,Drinks,National,display_only,2774.0,1725.306366,752.558786
+Soft drinks,Drinks,National,mailer_only,12436.0,7629.448501,2583.582625
+Soft drinks,Drinks,Private,after_promo,2483.0,1772.297447,1517.696242
+Soft drinks,Drinks,Private,any_promo,2880.0,1725.928457,1160.361446
+Soft drinks,Drinks,Private,display_and_mailer,426.0,335.061701,136.922444
+Soft drinks,Drinks,Private,display_only,1076.0,521.102403,307.378473
+Soft drinks,Drinks,Private,mailer_only,1378.0,1093.099939,837.682329
+Soup,Pantry,National,after_promo,3259.0,2670.147376,2261.016955
+Soup,Pantry,National,any_promo,6512.0,5353.303109,1731.549307
+Soup,Pantry,National,display_and_mailer,1933.0,1775.526493,307.732213
+Soup,Pantry,National,display_only,1847.0,1456.346909,524.076655
+Soup,Pantry,National,mailer_only,2732.0,2513.903685,1014.51125
+Soup,Pantry,Private,after_promo,469.0,369.973067,207.142652
+Soup,Pantry,Private,any_promo,1506.0,1032.443102,240.104658
+Soup,Pantry,Private,display_and_mailer,515.0,445.144997,49.95518
+Soup,Pantry,Private,display_only,620.0,486.082613,119.784837
+Soup,Pantry,Private,mailer_only,371.0,323.310607,104.710693
+Sparkling and flavored water,Drinks,National,after_promo,328.0,240.854858,209.991867
+Sparkling and flavored water,Drinks,National,any_promo,1012.0,654.712584,214.973379
+Sparkling and flavored water,Drinks,National,display_and_mailer,223.0,186.241207,31.660471
+Sparkling and flavored water,Drinks,National,display_only,537.0,342.037237,131.524333
+Sparkling and flavored water,Drinks,National,mailer_only,252.0,201.255117,70.844221
+Sparkling and flavored water,Drinks,Private,after_promo,121.0,55.027099,56.40981
+Sparkling and flavored water,Drinks,Private,any_promo,497.0,124.983144,67.303337
+Sparkling and flavored water,Drinks,Private,display_and_mailer,52.0,23.888386,13.020434
+Sparkling and flavored water,Drinks,Private,display_only,426.0,119.874214,62.654802
+Sparkling and flavored water,Drinks,Private,mailer_only,19.0,12.959055,10.674296
+Spices,Pantry,National,after_promo,49.0,42.516945,24.374939
+Spices,Pantry,National,any_promo,69.0,56.327853,30.395854
+Spices,Pantry,National,display_and_mailer,0.0,0.0,0.047619
+Spices,Pantry,National,display_only,67.0,54.445802,28.381025
+Spices,Pantry,National,mailer_only,2.0,1.882051,1.971188
+Spices,Pantry,Private,after_promo,399.0,342.652747,260.900516
+Spices,Pantry,Private,any_promo,482.0,372.055938,197.549624
+Spices,Pantry,Private,display_and_mailer,11.0,10.252307,4.87909
+Spices,Pantry,Private,display_only,301.0,221.057553,81.562475
+Spices,Pantry,Private,mailer_only,170.0,160.507034,121.488498
+Sports drinks,Drinks,National,after_promo,1562.0,993.808061,794.757777
+Sports drinks,Drinks,National,any_promo,3690.0,1991.224033,853.580943
+Sports drinks,Drinks,National,display_and_mailer,954.0,691.050199,221.067762
+Sports drinks,Drinks,National,display_only,1238.0,771.058227,274.587743
+Sports drinks,Drinks,National,mailer_only,1498.0,1079.696422,546.7329
+Sugar and sweeteners,Pantry,National,after_promo,37.0,30.979497,22.520987
+Sugar and sweeteners,Pantry,National,any_promo,54.0,43.246584,22.243108
+Sugar and sweeteners,Pantry,National,display_and_mailer,5.0,4.763024,1.426242
+Sugar and sweeteners,Pantry,National,display_only,38.0,30.362637,15.161369
+Sugar and sweeteners,Pantry,National,mailer_only,11.0,10.219728,7.107036
+Sugar and sweeteners,Pantry,Private,after_promo,295.0,251.074253,180.473138
+Sugar and sweeteners,Pantry,Private,any_promo,767.0,578.707235,219.064633
+Sugar and sweeteners,Pantry,Private,display_and_mailer,227.0,205.108817,64.900401
+Sugar and sweeteners,Pantry,Private,display_only,336.0,256.817049,99.150317
+Sugar and sweeteners,Pantry,Private,mailer_only,204.0,183.360278,77.563752
+Tissues and napkins,Household & personal care,National,after_promo,234.0,176.1766,168.355703
+Tissues and napkins,Household & personal care,National,any_promo,329.0,262.755888,106.486957
+Tissues and napkins,Household & personal care,National,display_and_mailer,29.0,21.455688,6.9397
+Tissues and napkins,Household & personal care,National,display_only,98.0,80.327231,19.112221
+Tissues and napkins,Household & personal care,National,mailer_only,202.0,175.272984,86.207721
+Tissues and napkins,Household & personal care,Private,after_promo,218.0,189.822218,143.864094
+Tissues and napkins,Household & personal care,Private,any_promo,268.0,229.40763,127.419448
+Tissues and napkins,Household & personal care,Private,display_and_mailer,36.0,34.444573,14.236898
+Tissues and napkins,Household & personal care,Private,display_only,113.0,99.028985,41.852384
+Tissues and napkins,Household & personal care,Private,mailer_only,119.0,109.395109,77.544572
+Toilet paper,Household & personal care,National,after_promo,817.0,648.492548,520.71424
+Toilet paper,Household & personal care,National,any_promo,1861.0,1422.15372,507.24428
+Toilet paper,Household & personal care,National,display_and_mailer,953.0,833.536801,199.364565
+Toilet paper,Household & personal care,National,display_only,397.0,298.987203,137.213553
+Toilet paper,Household & personal care,National,mailer_only,511.0,455.32624,230.616127
+Toilet paper,Household & personal care,Private,after_promo,108.0,91.961854,85.888343
+Toilet paper,Household & personal care,Private,any_promo,444.0,310.338602,116.169193
+Toilet paper,Household & personal care,Private,display_and_mailer,208.0,180.810062,51.937017
+Toilet paper,Household & personal care,Private,display_only,185.0,125.128531,46.492745
+Toilet paper,Household & personal care,Private,mailer_only,51.0,46.532736,30.481427
+Water,Drinks,National,after_promo,252.0,181.21573,142.76474
+Water,Drinks,National,any_promo,915.0,532.380022,146.026272
+Water,Drinks,National,display_and_mailer,94.0,85.968844,15.543149
+Water,Drinks,National,display_only,661.0,378.781784,103.668918
+Water,Drinks,National,mailer_only,160.0,146.919889,46.588557
+Water,Drinks,Private,after_promo,4.0,3.031111,1.705027
+Water,Drinks,Private,any_promo,18.0,12.817496,1.40192
+Water,Drinks,Private,display_only,18.0,12.817496,1.40192
+Yogurt,Dairy & eggs,National,after_promo,6031.0,3651.68261,3500.086537
+Yogurt,Dairy & eggs,National,any_promo,6656.0,4545.325309,2550.975774
+Yogurt,Dairy & eggs,National,display_and_mailer,859.0,748.598538,247.225671
+Yogurt,Dairy & eggs,National,display_only,348.0,185.802676,189.482025
+Yogurt,Dairy & eggs,National,mailer_only,5449.0,3940.821265,2263.971278
+Yogurt,Dairy & eggs,Private,after_promo,5392.0,2570.711058,2609.1045
+Yogurt,Dairy & eggs,Private,any_promo,4310.0,2469.011955,2112.495467
+Yogurt,Dairy & eggs,Private,display_and_mailer,318.0,274.753274,194.713226
+Yogurt,Dairy & eggs,Private,display_only,191.0,150.243367,129.813578
+Yogurt,Dairy & eggs,Private,mailer_only,3801.0,2283.416542,1984.408934

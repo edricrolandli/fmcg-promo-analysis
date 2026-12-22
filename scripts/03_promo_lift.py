@@ -51,7 +51,10 @@ def main() -> None:
             "after_promo": lift(after), "after_ci_low": after_low, "after_ci_high": after_high,
             "promo_lift_all_year_products": lift(promo[promo["product_id"].isin(all_year)]),
         })
-    out = pd.DataFrame(rows).sort_values("promo_lift", ascending=False).round(3)
+    names = pd.read_csv("docs/category_names.csv")
+    out = names.merge(pd.DataFrame(rows), on="category", how="right", validate="one_to_one")
+    assert out["category_name"].notna().all(), "category without a readable name"
+    out = out.sort_values("promo_lift", ascending=False).round(3)
     out.to_csv("reports/results/q3_lift_by_category.csv", index=False, lineterminator="\n")
     print(f"{len(out)} categories\n{out.head(12).to_string(index=False)}")
 

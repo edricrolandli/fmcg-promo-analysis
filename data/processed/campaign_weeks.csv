@@ -1,0 +1,133 @@
+campaign_id,week_from_start,households,weighted_sales,group
+13,-16,122.0,3403.35,Similar households
+13,-15,122.0,3939.61,Similar households
+13,-14,122.0,3779.55,Similar households
+13,-13,122.0,4020.89,Similar households
+13,-12,122.0,4368.65,Similar households
+13,-11,122.0,4622.54,Similar households
+13,-10,122.0,3405.02,Similar households
+13,-9,122.0,4181.68,Similar households
+13,-8,122.0,3712.3,Similar households
+13,-7,122.0,4394.32,Similar households
+13,-6,122.0,4169.73,Similar households
+13,-5,122.0,4598.23,Similar households
+13,-4,122.0,3859.26,Similar households
+13,-3,122.0,4422.44,Similar households
+13,-2,122.0,3826.91,Similar households
+13,-1,122.0,4438.35,Similar households
+13,1,122.0,3755.13,Similar households
+13,2,122.0,3848.35,Similar households
+13,3,122.0,3168.53,Similar households
+13,4,122.0,4373.86,Similar households
+13,5,122.0,4134.66,Similar households
+13,6,122.0,2828.21,Similar households
+13,-16,122.0,3686.14,Recipients
+13,-15,122.0,3456.78,Recipients
+13,-14,122.0,3269.16,Recipients
+13,-13,122.0,4164.87,Recipients
+13,-12,122.0,4064.63,Recipients
+13,-11,122.0,4111.24,Recipients
+13,-10,122.0,4370.59,Recipients
+13,-9,122.0,4202.75,Recipients
+13,-8,122.0,3155.81,Recipients
+13,-7,122.0,2579.45,Recipients
+13,-6,122.0,4910.4,Recipients
+13,-5,122.0,3989.73,Recipients
+13,-4,122.0,4036.15,Recipients
+13,-3,122.0,3679.76,Recipients
+13,-2,122.0,2928.04,Recipients
+13,-1,122.0,4385.65,Recipients
+13,1,122.0,3686.44,Recipients
+13,2,122.0,3687.3,Recipients
+13,3,122.0,4025.43,Recipients
+13,4,122.0,3848.87,Recipients
+13,5,122.0,4193.86,Recipients
+13,6,122.0,3325.98,Recipients
+18,-16,158.0,3707.61,Similar households
+18,-15,158.0,3103.31,Similar households
+18,-14,158.0,4820.06,Similar households
+18,-13,158.0,4085.23,Similar households
+18,-12,158.0,4202.52,Similar households
+18,-11,158.0,4544.44,Similar households
+18,-10,158.0,4023.91,Similar households
+18,-9,158.0,3896.28,Similar households
+18,-8,158.0,4233.73,Similar households
+18,-7,158.0,4168.75,Similar households
+18,-6,158.0,3459.82,Similar households
+18,-5,158.0,4158.87,Similar households
+18,-4,158.0,4569.16,Similar households
+18,-3,158.0,3758.67,Similar households
+18,-2,158.0,3299.02,Similar households
+18,-1,158.0,3744.43,Similar households
+18,1,158.0,5011.46,Similar households
+18,2,158.0,4354.44,Similar households
+18,3,158.0,3612.97,Similar households
+18,4,158.0,3519.57,Similar households
+18,5,158.0,4417.61,Similar households
+18,6,158.0,4403.93,Similar households
+18,-16,158.0,4636.16,Recipients
+18,-15,158.0,3478.66,Recipients
+18,-14,158.0,3633.96,Recipients
+18,-13,158.0,4616.28,Recipients
+18,-12,158.0,3507.0,Recipients
+18,-11,158.0,3062.49,Recipients
+18,-10,158.0,2980.38,Recipients
+18,-9,158.0,4273.64,Recipients
+18,-8,158.0,3758.65,Recipients
+18,-7,158.0,3360.57,Recipients
+18,-6,158.0,3836.3,Recipients
+18,-5,158.0,4493.94,Recipients
+18,-4,158.0,3301.5,Recipients
+18,-3,158.0,4257.16,Recipients
+18,-2,158.0,4201.2,Recipients
+18,-1,158.0,3474.55,Recipients
+18,1,158.0,4079.04,Recipients
+18,2,158.0,4150.69,Recipients
+18,3,158.0,3478.72,Recipients
+18,4,158.0,4409.29,Recipients
+18,5,158.0,3861.68,Recipients
+18,6,158.0,3959.87,Recipients
+8,-16,462.0,15520.68,Similar households
+8,-15,462.0,15545.02,Similar households
+8,-14,462.0,19618.8,Similar households
+8,-13,462.0,19832.45,Similar households
+8,-12,462.0,18521.51,Similar households
+8,-11,462.0,21944.62,Similar households
+8,-10,462.0,18885.63,Similar households
+8,-9,462.0,20773.62,Similar households
+8,-8,462.0,17580.17,Similar households
+8,-7,462.0,16677.95,Similar households
+8,-6,462.0,18914.43,Similar households
+8,-5,462.0,17127.54,Similar households
+8,-4,462.0,16883.19,Similar households
+8,-3,462.0,14268.55,Similar households
+8,-2,462.0,16263.88,Similar households
+8,-1,462.0,18841.64,Similar households
+8,1,462.0,20427.69,Similar households
+8,2,462.0,17286.49,Similar households
+8,3,462.0,18328.36,Similar households
+8,4,462.0,17802.88,Similar households
+8,5,462.0,13638.7,Similar households
+8,6,462.0,16652.25,Similar households
+8,-16,462.0,18426.28,Recipients
+8,-15,462.0,17070.74,Recipients
+8,-14,462.0,21705.06,Recipients
+8,-13,462.0,19744.11,Recipients
+8,-12,462.0,19131.34,Recipients
+8,-11,462.0,19754.41,Recipients
+8,-10,462.0,20070.96,Recipients
+8,-9,462.0,18416.24,Recipients
+8,-8,462.0,18057.01,Recipients
+8,-7,462.0,19088.68,Recipients
+8,-6,462.0,20573.53,Recipients
+8,-5,462.0,18842.96,Recipients
+8,-4,462.0,21299.05,Recipients
+8,-3,462.0,18097.18,Recipients
+8,-2,462.0,16949.63,Recipients
+8,-1,462.0,21494.24,Recipients
+8,1,462.0,19311.4,Recipients
+8,2,462.0,19029.53,Recipients
+8,3,462.0,19828.04,Recipients
+8,4,462.0,19561.42,Recipients
+8,5,462.0,20797.54,Recipients
+8,6,462.0,18118.55,Recipients

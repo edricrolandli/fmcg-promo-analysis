@@ -4,9 +4,9 @@ Analysis of one year of FMCG purchases by **2,469 households (141,086 shopping t
 
 **Short answer:** products sell more units in weeks when they are on display or in the mailer, but the data does not prove that coupon campaigns made households spend more.
 
-**Tools:** SQL (DuckDB) · Python (pandas, statsmodels, matplotlib) · Excel and Tableau Public (next stage)
+**Tools:** SQL (DuckDB) · Python (pandas, statsmodels, matplotlib) · Excel (PivotTable, SUMIFS, VLOOKUP, INDEX/MATCH) · Tableau Public (next stage)
 
-**Notebook:** [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) · **Status:** analysis finished; Excel summary, dashboard and one-page summary in progress
+**One-page summary:** [PDF](reports/one_page_summary.pdf) · **Excel summary:** [`campaign_summary.xlsx`](reports/campaign_summary.xlsx) (pivot table, lookups, check against SQL) · **Notebook:** [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) · **Status:** the Tableau dashboard is in progress
 
 ---
 
@@ -81,6 +81,7 @@ python scripts/01_profile_raw.py       # data-quality profile
 python scripts/run_pipeline.py         # builds data/promo.duckdb, runs the tests, writes reports/results
 python scripts/02_campaign_effect.py   # matched campaign comparison
 python scripts/03_promo_lift.py        # promo lift by category
+python scripts/04_dashboard_data.py    # aggregated tables for Excel and Tableau
 jupyter nbconvert --to notebook --execute --inplace notebooks/analysis.ipynb
 ```
 
@@ -89,7 +90,7 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/analysis.ipynb
 sql/            staging, cleaning, marts, analysis queries and data tests
 scripts/        data download, profiling, pipeline runner, statistical comparisons
 notebooks/      charts and explanation
-docs/           metric definitions, cleaning log
-data/processed/ campaign table
-reports/        figures, query results, data-quality profile
+docs/           metric definitions, cleaning log, readable category names
+data/processed/ aggregated tables for Excel and Tableau
+reports/        one-page summary, Excel summary, figures, query results, data-quality profile
 ```

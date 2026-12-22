@@ -1,6 +1,6 @@
 -- 02_cleaning.sql
 -- Apply the cleaning decisions documented in docs/cleaning_log.md.
--- Each decision is tagged [C1]..[C6] so it can be traced back to the log.
+-- Each decision is tagged [C1]..[C7] so it can be traced back to the log.
 
 -- [C2] FMCG scope: remove fuel, miscellaneous codes (gift cards, unclassified fuel), coupon lines
 --      and products that are missing from the product table.
@@ -36,7 +36,7 @@ JOIN clean_products p USING (product_id);
 CREATE OR REPLACE TABLE clean_households AS
 SELECT DISTINCT household_id FROM stg_transactions;
 
--- [C4] The coupon table repeats some rows; keep one row per campaign, coupon and product.
+-- [C4] The coupon table repeats some rows; keep one row per campaign and product.
 CREATE OR REPLACE TABLE clean_campaign_products AS
 SELECT DISTINCT campaign_id, product_id FROM stg_coupons;
 
@@ -53,3 +53,11 @@ FROM stg_promotions
 JOIN clean_products USING (product_id)
 WHERE week > 1
 GROUP BY ALL;
+
+-- [C7] Stores with promo records in every week from 2 to 53. In the other stores, a week without
+--      records could be a gap in the data and not a week without promos.
+CREATE OR REPLACE TABLE clean_promo_stores AS
+SELECT store_id
+FROM clean_promo_weeks
+GROUP BY store_id
+HAVING COUNT(DISTINCT week) = 52;

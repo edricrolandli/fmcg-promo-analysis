@@ -21,7 +21,7 @@ Currency is US dollars.
 | **Campaign period** | Start date to end date, both included. |
 | **Recipient** | Household on the campaign's mailing list, with no other campaign active from the start of the baseline to the end of the campaign. |
 | **Comparison household** | Household not on the list, with the same rule: no campaign at all in that time. |
-| **Matching** | Each recipient is paired with the most similar comparison household in the same campaign, using baseline sales, trips, active weeks and trend. Recipients without a close match are left out and counted. A comparison household can be used more than once. |
+| **Matching** | Each recipient is paired with the most similar comparison household in the same campaign, using baseline sales, trips, active weeks and trend. The propensity score may differ by at most 0.2 standard deviations; recipients without such a match are left out and counted. A comparison household can be used more than once. |
 | **Campaign effect** | (Recipient campaign period − recipient baseline) − (matched household campaign period − matched household baseline), in FMCG sales per household per week. |
 
 Main result: the Type A campaigns 8, 13 and 18 together. Campaign 27 is left out because it starts less than 16 weeks after the data begins.
@@ -31,7 +31,7 @@ Main result: the Type A campaigns 8, 13 and 18 together. Campaign 27 is left out
 |---|---|
 | **Redemption rate** | Recipients who used at least one coupon of the campaign / all recipients. |
 | **Complete campaign** | Campaign that starts and ends in 2017. Only these are compared. |
-| **Effect by type** | Same method as question 1. Type C is not estimated: only 5 of its recipients had no other campaign at the same time. |
+| **Effect by type** | Same method as question 1. Type C is not estimated: almost all of its recipients also received other campaigns at the same time. |
 
 ## Question 3: display and mailer
 | Metric | Definition |
@@ -39,7 +39,9 @@ Main result: the Type A campaigns 8, 13 and 18 together. Campaign 27 is left out
 | **Promo week** | Week in which a product is on display or in the mailer in a store. Every row in the promotions table is one of these. |
 | **After-promo week** | The first or second week after a promo ends, without a new promo. |
 | **Normal week** | Any other week in which the product is on sale. |
+| **Stores** | The 104 stores with promo records in every week. |
 | **Promo lift** | Units per store-week in promo weeks / units per store-week in normal weeks, compared within the same product and store. 1.50 means 50% more. |
+| **Categories shown** | At least 20 products, 500 units in promo weeks and 500 units in normal weeks. |
 | **After-promo change** | The same ratio for after-promo weeks. Below 1.00 means shoppers bought ahead during the promo. |
 
 Price discounts are reported separately. The data only shows a discount when the product was sold, so weeks with a discount and no sales are invisible. Products on display or in the mailer are often discounted too, so the lift includes the price cut.

@@ -60,11 +60,11 @@ raw files ─► sql/01_staging.sql ─► sql/02_cleaning.sql ─► sql/03_mar
 **3. Products sell 1.5 to 2.6 times as many units in promo weeks.** The higher number compares promo weeks with normal weeks of the same product and store. The lower one compares stores with and without the promo in the same week, which removes season and chain-wide price cuts. Bacon (10.4x), breakfast sausage (4.9x), chicken (4.6x), ice cream (4.2x) and pork (3.9x) rise the most and come back close to normal. Candy and baking products also rise, but stay high after the promo, so part of that is the season.
 ![Lift by category](reports/figures/fig4_category_lift.png)
 
-**4. No sign of a drop after promos.** Units stay 37% above normal in the first week after a promo and 5% above in the fourth. Sales do not fall below normal, so there is no sign that shoppers only bought ahead.
+**4. No sign of a drop after promos.** Units stay 37% above normal in the first week after a promo and 5% above in the fourth. Sales do not fall below normal, so there is no sign that shoppers only bought ahead. Units were also **26% above normal in the week before the promo**, so something else, such as an earlier price cut or the season, may explain part of the lift.
 ![Units before, during and after a promo](reports/figures/fig5_weeks_around_promo.png)
 
 ## 5. Recommendation
-**Hold out a random group from the next Type A campaign.** For example, leave 10% of the selected households without coupons and compare the two groups. Today the campaign goes to households that already spend more, so even a careful comparison cannot separate the campaign from the customers it was sent to.
+**Hold out a random group from the next Type A campaign.** Leave some of the selected households without coupons and compare the two groups. Size matters: in a campaign as large as campaign 18 (1,133 recipients), holding out 10% would reliably detect (80% power) only a difference of about $7 per week, and even an equal split only about $4. For a difference near $3, run the holdout across several campaigns. Today the campaign goes to households that already spend more, so even a careful comparison cannot separate the campaign from the customers it was sent to.
 
 ## 6. Limitations
 - Observational data: campaigns were not sent at random, so the results show differences and not proven causes.
